@@ -589,3 +589,72 @@ Pulse the walnuts in a food processor fitted with the steel blade until the piec
 
 - BSM Stone-Milled All-Purpose Flour (Standard, $14 / 2.5 lb) suitable for génoise — Yecora Rojo + Crawford Red blend, sifted to '00'. Stone-milled has higher protein and slight bran content vs commodity AP; expect denser sponge if substituted 1:1. Test before committing for special occasions.
 - "Larger cornstarch" book note: use 35g (5 Tbsp) for pastry cream when destined for tres leches filling — needs firmer set to hold layered structure.
+
+---
+
+## Banana Cake with Salted Dark Chocolate Ganache
+
+**Original Source:** Red Currant Bakery
+**Author:** Audrey
+**Published:** March 8, 2025
+**Links:**
+- Recipe: https://redcurrantbakery.com/banana-cake/
+
+### Source Inconsistencies (flagged)
+
+| Field | Ingredients card | Instructions text | Resolution |
+|-------|-----------------|-------------------|------------|
+| Ganache butter | 50g | "Add in 40 grams of soft butter" | 40g used (instruction) |
+| Whipped cream water | 40g | "add in 50 grams of cold water" | 50g used (instruction) |
+
+### Original Ingredients
+
+**Banana Cake Batter:**
+- 45 grams unsalted butter
+- 75 grams dark brown sugar
+- 2 teaspoon ground cinnamon
+- 3 bananas ripe, approximately 325 grams once peeled
+- 75 grams white granulated sugar
+- 1 teaspoon vanilla extract
+- 1/2 teaspoon fine sea salt
+- 2 eggs standard large
+- 100 grams sour cream or full fat greek yogurt
+- 60 grams vegetable oil or any other neutral oil
+- 2 shots espresso
+- 200 grams all purpose flour
+- 1 teaspoon baking soda
+
+**Add Ins:**
+- 1 banana medium, peeled and chopped
+
+**Dark Chocolate Ganache:**
+- 225 grams dark chocolate chopped
+- 225 grams heavy cream
+- 50 grams unsalted butter (note: instructions say 40g — see inconsistency note above)
+- 2 big pinches flaky sea salt
+
+**Sour Cream Whipped Cream:**
+- 40 grams water cool (note: instructions say 50g — see inconsistency note above)
+- 1 packet gelatin about 7 grams
+- 325 grams heavy cream
+- 50 grams powdered sugar
+- 1/2 teaspoon fine sea salt
+- 1 teaspoon vanilla bean paste or vanilla extract
+- 400 grams sour cream
+
+### Conversion Reference
+
+| Original | Metric | Notes |
+|----------|--------|-------|
+| 2 tsp cinnamon | 5g | 2.5g/tsp standard |
+| 1 tsp vanilla extract | 4g | Standard |
+| 1/2 tsp fine sea salt | 3g | 6g/tsp standard |
+| 2 large eggs | 100g | 50g/egg without shell |
+| 2 shots espresso | 60g | 30ml/shot |
+| 1 tsp baking soda | 5g | Standard |
+| 1 medium banana (add-in) | 100g | Standard |
+| 2 big pinches flaky salt | 1g | Convention |
+| Ganache butter | 40g | Instruction value used (card says 50g) |
+| Whip water | 50g | Instruction value used (card says 40g) |
+| 1 tsp vanilla (whip) | 4g | Standard |
+| 1/2 tsp salt (whip) | 3g | Standard |

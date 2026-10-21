@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "name": "Banana Cake with Salted Dark Chocolate Ganache",
+    "source": {
+      "name": "Red Currant Bakery",
+      "url": "https://redcurrantbakery.com/banana-cake/",
+      "type": "original",
+      "author": "Audrey",
+      "accessed": "2026-10-21"
+    },
+    "yields": "16 slices (one 23cm × 23cm cake)",
+    "total_time": "~2 hrs 25 min (45 min active, 1 hr 40 min passive)",
+    "description": "Moist banana cake made with brown-butter caramelized bananas, topped with salted dark chocolate ganache and gelatin-stabilized sour cream whipped cream."
+  },
+  "config": {
+    "early_check_percent": 0.8,
+    "stats": {
+      "group": "Cakes",
+      "defaultYield": 16,
+      "unit": "slices",
+      "servingsPerItem": 1,
+      "servingUnit": "slice"
+    }
+  },
+  "version": "v1.0.0",
+  "change_log": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-10-21",
+      "summary": "Initial transcription from Red Currant Bakery (Audrey, March 2025). Volume measures standardized to grams; instruction-side values used for two source inconsistencies (ganache butter 40g; whip water 50g).",
+      "ingredients": [
+        {
+          "stageId": "BATTER",
+          "stageName": "Banana Cake Batter",
+          "ingredients": [
+            { "id": "unsalted-butter-batter", "name": "Unsalted Butter (batter)", "total": 45, "unit": "g", "breakdown": null },
+            { "id": "dark-brown-sugar", "name": "Dark Brown Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "ground-cinnamon", "name": "Ground Cinnamon", "total": 5, "unit": "g", "breakdown": null, "display_amount": "2 tsp" },
+            { "id": "ripe-bananas", "name": "Ripe Bananas (3)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "granulated-sugar", "name": "Granulated Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "vanilla-extract-batter", "name": "Vanilla Extract", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "fine-sea-salt-batter", "name": "Fine Sea Salt (batter)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "eggs", "name": "Eggs", "total": 100, "unit": "g", "breakdown": null, "display_amount": "2 large" },
+            { "id": "sour-cream-batter", "name": "Sour Cream (batter)", "total": 100, "unit": "g", "breakdown": null },
+            { "id": "neutral-oil", "name": "Neutral Oil", "total": 60, "unit": "g", "breakdown": null },
+            { "id": "espresso", "name": "Espresso", "total": 60, "unit": "g", "breakdown": null, "display_amount": "2 shots" },
+            { "id": "all-purpose-flour", "name": "All-Purpose Flour", "total": 200, "unit": "g", "breakdown": null },
+            { "id": "baking-soda", "name": "Baking Soda", "total": 5, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "add-in-banana", "name": "Banana (add-in)", "total": 100, "unit": "g", "breakdown": null, "display_amount": "1 medium" }
+          ]
+        },
+        {
+          "stageId": "GANACHE",
+          "stageName": "Dark Chocolate Ganache",
+          "ingredients": [
+            { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 225, "unit": "g", "breakdown": null },
+            { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 225, "unit": "g", "breakdown": null },
+            { "id": "unsalted-butter-ganache", "name": "Unsalted Butter (ganache)", "total": 40, "unit": "g", "breakdown": null },
+            { "id": "flaky-sea-salt", "name": "Flaky Sea Salt", "total": 1, "unit": "g", "breakdown": null, "display_amount": "2 big pinches" }
+          ]
+        },
+        {
+          "stageId": "CREAM",
+          "stageName": "Sour Cream Whipped Cream",
+          "ingredients": [
+            { "id": "water-gelatin", "name": "Water (gelatin bloom)", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "gelatin", "name": "Gelatin (unflavored)", "total": 7, "unit": "g", "breakdown": null, "display_amount": "1 packet" },
+            { "id": "heavy-cream-whip", "name": "Heavy Cream (whipped)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "powdered-sugar", "name": "Powdered Sugar", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "fine-sea-salt-whip", "name": "Fine Sea Salt (whipped cream)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "vanilla-whip", "name": "Vanilla (whipped cream)", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "sour-cream-whip", "name": "Sour Cream (whipped cream)", "total": 400, "unit": "g", "breakdown": null }
+          ]
+        }
+      ]
+    }
+  ],
+  "vessels": [
+    { "id": "V1", "name": "Medium Saucepan", "reuse": "Banana caramelization → rinsed → cream heating (ganache)" },
+    { "id": "V2", "name": "Large Heatproof Mixing Bowl", "reuse": "Banana mixture cooling → wet batter assembly" },
+    { "id": "V3", "name": "Small Mixing Bowl", "reuse": "Dry ingredients → rinsed → gelatin bloom" },
+    { "id": "V4", "name": "23cm × 23cm Metal Baking Pan" },
+    { "id": "V5", "name": "Medium Heatproof Bowl", "reuse": "Chocolate ganache" },
+    { "id": "V6", "name": "Stand Mixer Bowl or Large Bowl", "reuse": "Whipped cream" }
+  ],
+  "stages": [
+    {
+      "id": "BATTER",
+      "title": "Banana Cake Batter",
+      "gather": {
+        "vessels": ["Medium Saucepan", "Large Heatproof Mixing Bowl", "Small Mixing Bowl"],
+        "equipment": ["Kitchen Scale", "Whisk", "Rubber Spatula"],
+        "ingredients": [
+          { "id": "unsalted-butter-batter", "name": "Unsalted Butter (batter)", "total": 45, "unit": "g", "breakdown": null },
+          { "id": "dark-brown-sugar", "name": "Dark Brown Sugar", "total": 75, "unit": "g", "breakdown": null },
+          { "id": "ground-cinnamon", "name": "Ground Cinnamon", "total": 5, "unit": "g", "breakdown": null, "display_amount": "2 tsp" },
+          { "id": "ripe-bananas", "name": "Ripe Bananas (3)", "total": 325, "unit": "g", "breakdown": null },
+          { "id": "granulated-sugar", "name": "Granulated Sugar", "total": 75, "unit": "g", "breakdown": null },
+          { "id": "vanilla-extract-batter", "name": "Vanilla Extract", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+          { "id": "fine-sea-salt-batter", "name": "Fine Sea Salt (batter)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+          { "id": "eggs", "name": "Eggs", "total": 100, "unit": "g", "breakdown": null, "display_amount": "2 large" },
+          { "id": "sour-cream-batter", "name": "Sour Cream (batter)", "total": 100, "unit": "g", "breakdown": null },
+          { "id": "neutral-oil", "name": "Neutral Oil", "total": 60, "unit": "g", "breakdown": null },
+          { "id": "espresso", "name": "Espresso", "total": 60, "unit": "g", "breakdown": null, "display_amount": "2 shots" },
+          { "id": "all-purpose-flour", "name": "All-Purpose Flour", "total": 200, "unit": "g", "breakdown": null },
+          { "id": "baking-soda", "name": "Baking Soda", "total": 5, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+          { "id": "add-in-banana", "name": "Banana (add-in)", "total": 100, "unit": "g", "breakdown": null, "display_amount": "1 medium" }
+        ]
+      },
+      "states": ["caramelize-bananas", "cool-banana-mixture", "mix-wet", "mix-dry", "fold-batter"]
+    },
+    {
+      "id": "BAKE",
+      "title": "Bake",
+      "gather": null,
+      "states": ["prep-pan", "bake-cake", "cool-in-pan", "unmold", "cool-completely"]
+    },
+    {
+      "id": "GANACHE",
+      "title": "Dark Chocolate Ganache",
+      "gather": {
+        "vessels": ["Medium Heatproof Bowl"],
+        "equipment": ["Offset Spatula or Spoon"],
+        "ingredients": [
+          { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 225, "unit": "g", "breakdown": null },
+          { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 225, "unit": "g", "breakdown": null },
+          { "id": "unsalted-butter-ganache", "name": "Unsalted Butter (ganache)", "total": 40, "unit": "g", "breakdown": null },
+          { "id": "flaky-sea-salt", "name": "Flaky Sea Salt", "total": 1, "unit": "g", "breakdown": null, "display_amount": "2 big pinches" }
+        ]
+      },
+      "states": ["prep-chocolate", "heat-and-steep", "finish-ganache", "cool-ganache", "spread-ganache"]
+    },
+    {
+      "id": "CREAM",
+      "title": "Sour Cream Whipped Cream",
+      "gather": {
+        "vessels": ["Stand Mixer Bowl or Large Bowl"],
+        "equipment": ["Electric Mixer", "Piping Bag or Spoon"],
+        "ingredients": [
+          { "id": "water-gelatin", "name": "Water (gelatin bloom)", "total": 50, "unit": "g", "breakdown": null },
+          { "id": "gelatin", "name": "Gelatin (unflavored)", "total": 7, "unit": "g", "breakdown": null, "display_amount": "1 packet" },
+          { "id": "heavy-cream-whip", "name": "Heavy Cream (whipped)", "total": 325, "unit": "g", "breakdown": null },
+          { "id": "powdered-sugar", "name": "Powdered Sugar", "total": 50, "unit": "g", "breakdown": null },
+          { "id": "fine-sea-salt-whip", "name": "Fine Sea Salt (whipped cream)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+          { "id": "vanilla-whip", "name": "Vanilla (whipped cream)", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+          { "id": "sour-cream-whip", "name": "Sour Cream (whipped cream)", "total": 400, "unit": "g", "breakdown": null }
+        ]
+      },
+      "states": ["bloom-gelatin", "start-whip", "dissolve-gelatin", "finish-whip", "top-cake"]
+    }
+  ],
+  "states": [
+    {
+      "id": "caramelize-bananas",
+      "title": "Caramelize Bananas",
+      "direction": "Add butter to medium saucepan over medium heat and melt. Peel 3 ripe bananas (325g) and cut in half lengthwise then crosswise. Add dark brown sugar, cinnamon, and bananas to the pan. Reduce to low heat; cook and stir regularly until bananas soften and become fragrant, 8–10 minutes. Bananas don't need to fully break down.",
+      "duration_min": 12,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Unsalted Butter (batter)", "amount": "45g" },
+        { "name": "Dark Brown Sugar", "amount": "75g" },
+        { "name": "Ground Cinnamon", "amount": "5g" },
+        { "name": "Ripe Bananas (3)", "amount": "325g" }
+      ],
+      "exit_condition": "Bananas soft and saucy; mixture fragrant with caramel and cinnamon; buttery glaze visible",
+      "notes": [
+        {
+          "text": "Don't let the butter brown before adding the bananas — it will naturally brown during the low-heat cook. Keep heat low to prevent burning.",
+          "critical": false,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "cool-banana-mixture",
+      "title": "Cool Banana Mixture",
+      "direction": "Pour caramelized banana mixture into the large heatproof mixing bowl. Set aside to cool completely to room temperature.",
+      "duration_min": 20,
+      "timer": true,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Mixture cooled to room temperature — not warm when touched",
+      "notes": [
+        {
+          "text": "Good time to preheat the oven to 350°F (175°C) with rack in the middle position.",
+          "critical": false,
+          "source": "agent"
+        },
+        {
+          "text": "The mixture must be fully cool before adding eggs — warm mixture will cook the eggs and activate baking soda prematurely.",
+          "critical": true,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "mix-wet",
+      "title": "Mix Wet Ingredients",
+      "direction": "Into the cooled banana mixture, add granulated sugar, fine sea salt, vanilla extract, sour cream, neutral oil, espresso, and eggs. Whisk to combine — this will also break down the bananas further. An electric mixer works well but a manual whisk is fine as long as everything is fully combined.",
+      "duration_min": 5,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Granulated Sugar", "amount": "75g" },
+        { "name": "Fine Sea Salt", "amount": "3g" },
+        { "name": "Vanilla Extract", "amount": "4g" },
+        { "name": "Sour Cream", "amount": "100g" },
+        { "name": "Neutral Oil", "amount": "60g" },
+        { "name": "Espresso", "amount": "60g" },
+        { "name": "Eggs", "amount": "100g" }
+      ],
+      "exit_condition": "All wet ingredients fully incorporated; smooth and uniform with no visible streaks",
+      "notes": null
+    },
+    {
+      "id": "mix-dry",
+      "title": "Whisk Dry Ingredients",
+      "direction": "In the small mixing bowl, whisk together all-purpose flour and baking soda until evenly combined.",
+      "duration_min": 2,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "All-Purpose Flour", "amount": "200g" },
+        { "name": "Baking Soda", "amount": "5g" }
+      ],
+      "exit_condition": "Flour and baking soda evenly combined with no clumps",
+      "notes": null
+    },
+    {
+      "id": "fold-batter",
+      "title": "Fold Batter",
+      "direction": "Pour dry ingredients into the wet ingredients bowl. Peel the add-in banana and chop into 1.5cm chunks; scatter over the dry ingredients. Using a rubber spatula, fold everything together until just combined — stop as soon as no dry flour is visible.",
+      "duration_min": 3,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Banana (add-in)", "amount": "100g" }
+      ],
+      "exit_condition": "No visible dry streaks; banana chunks distributed throughout batter",
+      "notes": [
+        {
+          "text": "Do not overmix — banana cake easily becomes tough if the flour is over-developed. Fold only until the last streak of flour disappears.",
+          "critical": true,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "prep-pan",
+      "title": "Prep Pan",
+      "direction": "Grease the 23cm × 23cm metal pan with baking spray (with flour) or line with parchment paper. Pour batter in and spread evenly. Optionally sprinkle 50g granulated sugar evenly over the top — this adds crunch and prevents the top from mounding.",
+      "duration_min": 3,
+      "timer": false,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Batter in greased pan; oven confirmed at 350°F (175°C)",
+      "notes": null
+    },
+    {
+      "id": "bake-cake",
+      "title": "Bake",
+      "direction": "Bake on middle rack for 15 minutes. Rotate pan 180° and bake for another 10–15 minutes until edges are golden brown and a toothpick inserted in the center comes out clean.",
+      "duration_min": 27,
+      "timer": true,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Edges golden brown; toothpick comes out clean with no wet batter",
+      "notes": [
+        {
+          "text": "Use a metal pan only — glass bakeware significantly alters baking time and evenness.",
+          "critical": false,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "cool-in-pan",
+      "title": "Cool in Pan",
+      "direction": "Remove pan from oven and set on a wire rack for 15 minutes before unmolding.",
+      "duration_min": 15,
+      "timer": true,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Cake cooled 15 minutes; edges slightly pulling from pan sides",
+      "notes": null
+    },
+    {
+      "id": "unmold",
+      "title": "Unmold Cake",
+      "direction": "Flip cake out onto a wire rack. Peel away parchment paper if used.",
+      "duration_min": 2,
+      "timer": false,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Cake released cleanly onto wire rack; bottom crust intact",
+      "notes": null
+    },
+    {
+      "id": "cool-completely",
+      "title": "Cool Completely",
+      "direction": "Leave cake on wire rack until completely cool throughout before applying ganache.",
+      "duration_min": 45,
+      "timer": true,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Cake at room temperature throughout — not warm at all when pressed gently",
+      "notes": [
+        {
+          "text": "The cake must be completely cool — residual heat will melt the ganache and run it off the sides.",
+          "critical": true,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "prep-chocolate",
+      "title": "Chop Chocolate",
+      "direction": "Roughly chop dark chocolate or break by hand into the medium heatproof bowl.",
+      "duration_min": 3,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Dark Chocolate", "amount": "225g" }
+      ],
+      "exit_condition": "Chocolate in rough pieces in heatproof bowl",
+      "notes": null
+    },
+    {
+      "id": "heat-and-steep",
+      "title": "Heat Cream and Steep",
+      "direction": "Heat heavy cream in the saucepan over medium heat, or in a microwave-safe container in 30-second intervals, until steaming. Pour over chocolate and immediately cover with a cutting board or lid. Let sit undisturbed for 1 minute.",
+      "duration_min": 4,
+      "timer": true,
+      "parallel": false,
+      "components": [
+        { "name": "Heavy Cream (ganache)", "amount": "225g" }
+      ],
+      "exit_condition": "1 minute steep complete; chocolate visibly softened under the cover",
+      "notes": null
+    },
+    {
+      "id": "finish-ganache",
+      "title": "Emulsify Ganache",
+      "direction": "Remove cover and whisk gently from the center outward until smooth and glossy. Add 40g soft butter and whisk again until fully emulsified.",
+      "duration_min": 3,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Unsalted Butter (ganache)", "amount": "40g" }
+      ],
+      "exit_condition": "Ganache smooth and glossy throughout; no butter streaks or unmelted chocolate",
+      "notes": null
+    },
+    {
+      "id": "cool-ganache",
+      "title": "Cool Ganache to Spreadable",
+      "direction": "Set ganache aside at room temperature. Stir gently every 10–15 minutes until thickened enough to spread without running off the cake sides.",
+      "duration_min": 40,
+      "timer": true,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Ganache spreadable — falls slowly from a spoon and mounds slightly when scooped",
+      "notes": null
+    },
+    {
+      "id": "spread-ganache",
+      "title": "Spread Ganache",
+      "direction": "Scoop thickened ganache onto the cooled cake. Use the back of a spoon or an offset spatula to spread into a thick, even layer. Sprinkle flaky sea salt over the top.",
+      "duration_min": 5,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Flaky Sea Salt", "amount": "1g" }
+      ],
+      "exit_condition": "Ganache spread in an even thick layer across the whole top; flaky salt applied",
+      "notes": null
+    },
+    {
+      "id": "bloom-gelatin",
+      "title": "Bloom Gelatin",
+      "direction": "Add 50g cool water to a small bowl. Sprinkle the gelatin packet evenly over the surface. Stir briefly and set aside to bloom for 5 minutes.",
+      "duration_min": 6,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Water (gelatin bloom)", "amount": "50g" },
+        { "name": "Gelatin (unflavored)", "amount": "7g" }
+      ],
+      "exit_condition": "Gelatin has absorbed all water; solid, opaque, and uniformly bloomed",
+      "notes": [
+        {
+          "text": "Do not skip the gelatin — sour cream softens whipped cream enough that most of it will run off the cake without it.",
+          "critical": true,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "start-whip",
+      "title": "Begin Whipping Cream",
+      "direction": "Pour cold heavy cream into stand mixer bowl. Add powdered sugar, vanilla, and fine sea salt. Whip on medium speed until soft lines begin to form — not stiff peaks yet.",
+      "duration_min": 4,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Heavy Cream (whipped)", "amount": "325g" },
+        { "name": "Powdered Sugar", "amount": "50g" },
+        { "name": "Vanilla (whipped cream)", "amount": "4g" },
+        { "name": "Fine Sea Salt (whipped cream)", "amount": "3g" }
+      ],
+      "exit_condition": "Cream thickened; soft lines visible when mixer lifts; not yet at stiff peaks",
+      "notes": null
+    },
+    {
+      "id": "dissolve-gelatin",
+      "title": "Dissolve Gelatin",
+      "direction": "Microwave the bloomed gelatin for 10–15 seconds until fully dissolved and fluid. Do not boil. Let cool for 2 minutes until warm but not hot.",
+      "duration_min": 3,
+      "timer": false,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Gelatin fully dissolved and pourable; not steaming; warm but not hot to the touch",
+      "notes": null
+    },
+    {
+      "id": "finish-whip",
+      "title": "Finish Whipped Cream",
+      "direction": "Return mixer to medium-high speed. Slowly stream dissolved gelatin into the whipping cream. Continue until medium-stiff peaks form. Without stopping the mixer, add all the sour cream and whip to combine.",
+      "duration_min": 4,
+      "timer": false,
+      "parallel": false,
+      "components": [
+        { "name": "Sour Cream (whipped cream)", "amount": "400g" }
+      ],
+      "exit_condition": "Cream holds medium-stiff peaks; sour cream fully incorporated; texture light and billowy",
+      "notes": [
+        {
+          "text": "The gelatin helps it set — it doesn't need to be super stiff yet, just firm enough to hold shape once piped.",
+          "critical": false,
+          "source": "agent"
+        }
+      ]
+    },
+    {
+      "id": "top-cake",
+      "title": "Top and Serve",
+      "direction": "Immediately pipe or spoon whipped cream in a thick layer over the salted ganache — work quickly as the gelatin begins setting. Optionally dust with cocoa powder. Serve immediately or refrigerate.",
+      "duration_min": 5,
+      "timer": false,
+      "parallel": false,
+      "components": null,
+      "exit_condition": "Whipped cream layer applied over ganache; cake fully assembled",
+      "notes": [
+        {
+          "text": "The gelatin sets quickly — pipe directly from the bowl. Once assembled, the cake keeps covered in the fridge for up to 3 days. Let sit at room temperature 20 minutes before serving.",
+          "critical": true,
+          "source": "agent"
+        }
+      ]
+    }
+  ],
+  "nutrition": {
+    "servings": 16,
+    "servingSize": "1 slice",
+    "calculatedDate": "2025-03-08",
+    "dataSource": "Red Currant Bakery site-provided values (redcurrantbakery.com/banana-cake/); per-ingredient FDC breakdown pending",
+    "totals": {
+      "calories": 6864,
+      "protein": 96,
+      "totalFat": 464,
+      "saturatedFat": 272,
+      "carbohydrates": 608,
+      "sugar": 352,
+      "fiber": 48,
+      "sodium": 10928
+    },
+    "perServing": {
+      "calories": 429,
+      "protein": 6,
+      "totalFat": 29,
+      "saturatedFat": 17,
+      "carbohydrates": 38,
+      "sugar": 22,
+      "fiber": 3,
+      "sodium": 683
+    },
+    "breakdown": []
+  },
+  "reheat": {
+    "methods": [
+      {
+        "method": "Refrigerator",
+        "detail": "Store assembled cake covered in fridge up to 3 days. Remove 20 minutes before serving to soften the ganache and cream.",
+        "source": "agent"
+      }
+    ]
+  }
+}

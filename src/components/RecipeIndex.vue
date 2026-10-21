@@ -69,6 +69,7 @@ function hasActiveScratchpad(recipeId: string): boolean {
 
 const categoryMap: Record<string, string> = {
   'atk-cinnamon-buns-ultimate': 'baking',
+  'banana-cake': 'baking',
   'birote-salado': 'baking',
   'tartine-baguette': 'baking',
   'candida-focaccia': 'grain-free',
