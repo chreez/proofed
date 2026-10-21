@@ -5359,6 +5359,180 @@
         "perServing": 0.38,
         "servings": 46
       }
+    },
+    {
+      "date": "2026-09-25",
+      "start_date": "2026-09-25",
+      "version": "v2.6.0",
+      "summary": "3.27x batch — dough prepped, not yet baked. Butter browned 9/25, mixed 9/26, fridge rest overnight.",
+      "notes": [
+        "3.27x scale — first time above tested 2.0x max. 735g browned butter.",
+        "Chocolate deviation: only had 70g Ghirardelli 60% bittersweet; filled remaining chocolate-accent slot with Nestlé semisweet. Total fold chocolate: 490g instead of spec.",
+        "Dough mixed and resting in fridge. Not yet scooped or baked — working through previous batch."
+      ],
+      "photos": [],
+      "next_time": [],
+      "bake_notes": [
+        {
+          "timestamp": "2026-09-25T00:00:00Z",
+          "raw": "browned 735g butter",
+          "notable": true,
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-09-26T00:00:00Z",
+          "raw": "only had 70g Ghirardelli 60% bittersweet; shored up remaining 420g with Nestlé semisweet. Total fold chocolate-accent slot: 490g.",
+          "notable": true,
+          "processing": "mix"
+        },
+        {
+          "timestamp": "2026-09-26T00:00:00Z",
+          "raw": "mised and mixed",
+          "notable": false,
+          "processing": "mix"
+        },
+        {
+          "timestamp": "2026-09-26T00:00:00Z",
+          "raw": "mixing bowl at capacity — pretty much at the brim, could use a lid. any larger scaling would need a bigger bowl.",
+          "notable": true,
+          "processing": "mix"
+        },
+        {
+          "timestamp": "2026-09-27T04:30:00Z",
+          "raw": "mix went in the fridge at 11:30pm. will scoop tomorrow after resting.",
+          "notable": false,
+          "processing": "mix"
+        }
+      ],
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Brown Butter & Mix Dough",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter",
+              "total": 735,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "dark-brown-sugar",
+              "name": "Dark Brown Sugar",
+              "total": 686,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "granulated-sugar",
+              "name": "Granulated Sugar",
+              "total": 314,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "egg-yolks",
+              "name": "Egg Yolks (large)",
+              "total": 180,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "sourdough-discard",
+              "name": "Sourdough Discard (100% hydration)",
+              "total": 490,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "vanilla",
+              "name": "Vanilla Extract",
+              "total": 42,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "ap-flour",
+              "name": "All-Purpose Flour",
+              "total": 490,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "bread-flour",
+              "name": "Bread Flour",
+              "total": 229,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "einkorn-flour",
+              "name": "Einkorn Flour (Barton Springs Mill)",
+              "total": 327,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "baking-soda",
+              "name": "Baking Soda",
+              "total": 16,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "baking-powder",
+              "name": "Baking Powder",
+              "total": 7,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "fine-sea-salt",
+              "name": "Fine Sea Salt",
+              "total": 20,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "chocolate-primary",
+              "name": "Semisweet Chocolate Chips (fold)",
+              "total": 490,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "chocolate-accent",
+              "name": "Dark/Semisweet Chocolate Chips (fold — 60% blend)",
+              "total": 490,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "name": "Ghirardelli 60% Bittersweet",
+                  "amount": 70
+                },
+                {
+                  "name": "Nestlé Toll House Semisweet",
+                  "amount": 420
+                }
+              ]
+            },
+            {
+              "id": "chocolate-tops",
+              "name": "Semisweet Chocolate Chips (tops)",
+              "total": 163,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "flaky-salt",
+              "name": "Flaky Sea Salt (Maldon)",
+              "total": 7,
+              "unit": "g",
+              "breakdown": null
+            }
+          ]
+        }
+      ]
     }
   ],
   "reheat": {
