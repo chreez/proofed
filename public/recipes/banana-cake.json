@@ -22,8 +22,58 @@
       "servingUnit": "slice"
     }
   },
-  "version": "v1.0.0",
+  "version": "v1.1.0",
   "change_log": [
+    {
+      "version": "v1.1.0",
+      "date": "2026-10-21",
+      "summary": "Ganache adjusted to 2:1 ratio (300g chocolate / 150g cream) for firmer set and cleaner slices. Source recipe uses 1:1 (225g / 225g).",
+      "ingredients": [
+        {
+          "stageId": "BATTER",
+          "stageName": "Banana Cake Batter",
+          "ingredients": [
+            { "id": "unsalted-butter-batter", "name": "Unsalted Butter (batter)", "total": 45, "unit": "g", "breakdown": null },
+            { "id": "dark-brown-sugar", "name": "Dark Brown Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "ground-cinnamon", "name": "Ground Cinnamon", "total": 5, "unit": "g", "breakdown": null, "display_amount": "2 tsp" },
+            { "id": "ripe-bananas", "name": "Ripe Bananas (3)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "granulated-sugar", "name": "Granulated Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "vanilla-extract-batter", "name": "Vanilla Extract", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "fine-sea-salt-batter", "name": "Fine Sea Salt (batter)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "eggs", "name": "Eggs", "total": 100, "unit": "g", "breakdown": null, "display_amount": "2 large" },
+            { "id": "sour-cream-batter", "name": "Sour Cream (batter)", "total": 100, "unit": "g", "breakdown": null },
+            { "id": "neutral-oil", "name": "Neutral Oil", "total": 60, "unit": "g", "breakdown": null },
+            { "id": "espresso", "name": "Espresso", "total": 60, "unit": "g", "breakdown": null, "display_amount": "2 shots" },
+            { "id": "all-purpose-flour", "name": "All-Purpose Flour", "total": 200, "unit": "g", "breakdown": null },
+            { "id": "baking-soda", "name": "Baking Soda", "total": 5, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "add-in-banana", "name": "Banana (add-in)", "total": 100, "unit": "g", "breakdown": null, "display_amount": "1 medium" }
+          ]
+        },
+        {
+          "stageId": "GANACHE",
+          "stageName": "Dark Chocolate Ganache",
+          "ingredients": [
+            { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 300, "unit": "g", "breakdown": null },
+            { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 150, "unit": "g", "breakdown": null },
+            { "id": "unsalted-butter-ganache", "name": "Unsalted Butter (ganache)", "total": 40, "unit": "g", "breakdown": null },
+            { "id": "flaky-sea-salt", "name": "Flaky Sea Salt", "total": 1, "unit": "g", "breakdown": null, "display_amount": "2 big pinches" }
+          ]
+        },
+        {
+          "stageId": "CREAM",
+          "stageName": "Sour Cream Whipped Cream",
+          "ingredients": [
+            { "id": "water-gelatin", "name": "Water (gelatin bloom)", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "gelatin", "name": "Gelatin (unflavored)", "total": 7, "unit": "g", "breakdown": null, "display_amount": "1 packet" },
+            { "id": "heavy-cream-whip", "name": "Heavy Cream (whipped)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "powdered-sugar", "name": "Powdered Sugar", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "fine-sea-salt-whip", "name": "Fine Sea Salt (whipped cream)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "vanilla-whip", "name": "Vanilla (whipped cream)", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "sour-cream-whip", "name": "Sour Cream (whipped cream)", "total": 400, "unit": "g", "breakdown": null }
+          ]
+        }
+      ]
+    },
     {
       "version": "v1.0.0",
       "date": "2026-10-21",
@@ -122,8 +172,8 @@
         "vessels": ["Medium Heatproof Bowl"],
         "equipment": ["Offset Spatula or Spoon"],
         "ingredients": [
-          { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 225, "unit": "g", "breakdown": null },
-          { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 225, "unit": "g", "breakdown": null },
+          { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 300, "unit": "g", "breakdown": null },
+          { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 150, "unit": "g", "breakdown": null },
           { "id": "unsalted-butter-ganache", "name": "Unsalted Butter (ganache)", "total": 40, "unit": "g", "breakdown": null },
           { "id": "flaky-sea-salt", "name": "Flaky Sea Salt", "total": 1, "unit": "g", "breakdown": null, "display_amount": "2 big pinches" }
         ]
@@ -321,10 +371,16 @@
       "timer": false,
       "parallel": false,
       "components": [
-        { "name": "Dark Chocolate", "amount": "225g" }
+        { "name": "Dark Chocolate", "amount": "300g" }
       ],
       "exit_condition": "Chocolate in rough pieces in heatproof bowl",
-      "notes": null
+      "notes": [
+        {
+          "text": "2:1 ratio (300g chocolate / 150g cream) gives a firmer set and cleaner slices. For a more pourable ganache use 1:1 (225g / 225g) per the original recipe.",
+          "critical": false,
+          "source": "agent"
+        }
+      ]
     },
     {
       "id": "heat-and-steep",
@@ -334,7 +390,7 @@
       "timer": true,
       "parallel": false,
       "components": [
-        { "name": "Heavy Cream (ganache)", "amount": "225g" }
+        { "name": "Heavy Cream (ganache)", "amount": "150g" }
       ],
       "exit_condition": "1 minute steep complete; chocolate visibly softened under the cover",
       "notes": null
