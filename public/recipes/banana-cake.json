@@ -551,5 +551,66 @@
         "source": "agent"
       }
     ]
-  }
+  },
+  "cook_log": [
+    {
+      "date": "2026-10-21",
+      "version": "v1.1.0",
+      "status": "in_progress",
+      "notes": [
+        "First bake. Used disposable 9×9 aluminum foil pan — no metal pan on hand.",
+        "Vegetable oil used as neutral oil.",
+        "Whipped cream: ran 80g short on sour cream. No yogurt available. Used 320g sour cream + 80g softened cream cheese instead of 400g sour cream.",
+        "Came up short on sour cream — bought too small a container. Recipe quantities don't map cleanly to standard HEB container sizes."
+      ],
+      "next_time": [
+        { "text": "Check standard HEB container sizes before shopping and adjust buy quantities to avoid shortfalls — heavy cream and sour cream especially." }
+      ],
+      "ingredients": [
+        {
+          "stageId": "BATTER",
+          "stageName": "Banana Cake Batter",
+          "ingredients": [
+            { "id": "unsalted-butter-batter", "name": "Unsalted Butter (batter)", "total": 45, "unit": "g", "breakdown": null },
+            { "id": "dark-brown-sugar", "name": "Dark Brown Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "ground-cinnamon", "name": "Ground Cinnamon", "total": 5, "unit": "g", "breakdown": null, "display_amount": "2 tsp" },
+            { "id": "ripe-bananas", "name": "Ripe Bananas (3)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "granulated-sugar", "name": "Granulated Sugar", "total": 75, "unit": "g", "breakdown": null },
+            { "id": "vanilla-extract-batter", "name": "Vanilla Extract", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "fine-sea-salt-batter", "name": "Fine Sea Salt (batter)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "eggs", "name": "Eggs", "total": 100, "unit": "g", "breakdown": null, "display_amount": "2 large" },
+            { "id": "sour-cream-batter", "name": "Sour Cream (batter)", "total": 100, "unit": "g", "breakdown": null },
+            { "id": "neutral-oil", "name": "Neutral Oil", "total": 60, "unit": "g", "breakdown": null },
+            { "id": "espresso", "name": "Espresso", "total": 60, "unit": "g", "breakdown": null, "display_amount": "2 shots" },
+            { "id": "all-purpose-flour", "name": "All-Purpose Flour", "total": 200, "unit": "g", "breakdown": null },
+            { "id": "baking-soda", "name": "Baking Soda", "total": 5, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "add-in-banana", "name": "Banana (add-in)", "total": 100, "unit": "g", "breakdown": null, "display_amount": "1 medium" }
+          ]
+        },
+        {
+          "stageId": "GANACHE",
+          "stageName": "Dark Chocolate Ganache",
+          "ingredients": [
+            { "id": "dark-chocolate", "name": "Dark Chocolate", "total": 300, "unit": "g", "breakdown": null },
+            { "id": "heavy-cream-ganache", "name": "Heavy Cream (ganache)", "total": 150, "unit": "g", "breakdown": null },
+            { "id": "unsalted-butter-ganache", "name": "Unsalted Butter (ganache)", "total": 40, "unit": "g", "breakdown": null },
+            { "id": "flaky-sea-salt", "name": "Flaky Sea Salt", "total": 1, "unit": "g", "breakdown": null, "display_amount": "2 big pinches" }
+          ]
+        },
+        {
+          "stageId": "CREAM",
+          "stageName": "Sour Cream Whipped Cream",
+          "ingredients": [
+            { "id": "water-gelatin", "name": "Water (gelatin bloom)", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "gelatin", "name": "Gelatin (unflavored)", "total": 7, "unit": "g", "breakdown": null, "display_amount": "1 packet" },
+            { "id": "heavy-cream-whip", "name": "Heavy Cream (whipped)", "total": 325, "unit": "g", "breakdown": null },
+            { "id": "powdered-sugar", "name": "Powdered Sugar", "total": 50, "unit": "g", "breakdown": null },
+            { "id": "fine-sea-salt-whip", "name": "Fine Sea Salt (whipped cream)", "total": 3, "unit": "g", "breakdown": null, "display_amount": "1/2 tsp" },
+            { "id": "vanilla-whip", "name": "Vanilla (whipped cream)", "total": 4, "unit": "g", "breakdown": null, "display_amount": "1 tsp" },
+            { "id": "sour-cream-whip", "name": "Sour Cream (whipped cream)", "total": 320, "unit": "g", "breakdown": null }
+          ]
+        }
+      ]
+    }
+  ]
 }
