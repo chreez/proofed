@@ -556,16 +556,305 @@
     {
       "date": "2026-10-21",
       "version": "v1.1.0",
-      "status": "in_progress",
+      "outcome": "mid",
+      "summary": "First bake — cake baked successfully but whipped cream failed to come together; served ganache-only. 2:1 ganache held shape well and was firm after chilling, but chocolate dominated over banana flavor.",
       "notes": [
         "First bake. Used disposable 9×9 aluminum foil pan — no metal pan on hand.",
         "Vegetable oil used as neutral oil.",
-        "Whipped cream: ran 80g short on sour cream. Used 320g sour cream, skipped the cream cheese supplement — curious to see how it whips with the deficit.",
-        "Came up short on sour cream — bought too small a container. Recipe quantities don't map cleanly to standard HEB container sizes."
+        "Whipped cream: ran 80g short on sour cream. Used 320g sour cream, skipped the cream cheese supplement.",
+        "Came up short on sour cream — bought too small a container. Recipe quantities don't map cleanly to standard HEB container sizes.",
+        "Whipped cream did not come together — heavy cream appeared to over-whip or break during the initial 4-minute whip before gelatin and sour cream were added. Cake served with ganache only.",
+        "2:1 ganache held shape well. Firm after chilling — clean slices."
       ],
       "next_time": [
-        { "text": "Check standard HEB container sizes before shopping and adjust buy quantities to avoid shortfalls — heavy cream and sour cream especially." }
+        { "text": "Check standard HEB container sizes before shopping and adjust buy quantities to avoid shortfalls — heavy cream and sour cream especially." },
+        { "text": "Reduce ganache by ~50% — chocolate overpowered the banana flavor. Consider ~150g chocolate / 75g cream for a thinner layer." },
+        { "text": "Stay close during initial cream whip — separation visible at ~4 min before gelatin added. Add gelatin and sour cream sooner or whip to soft peaks only before incorporating." },
+        { "text": "Increase banana presence — more ripe bananas or increase the add-in banana amount to push banana flavor forward against the ganache." }
       ],
+      "cost": {
+        "items": [
+          {
+            "ingredientId": "unsalted-butter-batter",
+            "name": "Unsalted Butter (batter)",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Unsalted Butter Sticks",
+            "packageSize": "4 ct (1 lb)",
+            "packagePrice": 2.78,
+            "amount": 45,
+            "unit": "g",
+            "cost": 0.28
+          },
+          {
+            "ingredientId": "dark-brown-sugar",
+            "name": "Dark Brown Sugar",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Dark Brown Sugar",
+            "packageSize": "32 oz",
+            "packagePrice": 2.42,
+            "amount": 75,
+            "unit": "g",
+            "cost": 0.20
+          },
+          {
+            "ingredientId": "ground-cinnamon",
+            "name": "Ground Cinnamon",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Ground Cinnamon",
+            "packageSize": "1 oz",
+            "packagePrice": 0.53,
+            "amount": 5,
+            "unit": "g",
+            "cost": 0.09
+          },
+          {
+            "ingredientId": "ripe-bananas",
+            "name": "Ripe Bananas (caramelized)",
+            "sourceType": "heb",
+            "sourceName": "Fresh Bunch of Bananas",
+            "packageSize": "avg 2.4 lbs",
+            "packagePrice": 1.20,
+            "amount": 325,
+            "unit": "g",
+            "cost": 0.36
+          },
+          {
+            "ingredientId": "granulated-sugar",
+            "name": "Granulated Sugar",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Cane Extra Fine Granulated Sugar",
+            "packageSize": "4 lbs",
+            "packagePrice": 3.54,
+            "amount": 75,
+            "unit": "g",
+            "cost": 0.15
+          },
+          {
+            "ingredientId": "vanilla-extract-batter",
+            "name": "Vanilla Extract (batter)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Madagascar Bourbon Vanilla Extract",
+            "packageSize": "4 oz",
+            "packagePrice": 9.98,
+            "amount": 4,
+            "unit": "g",
+            "cost": 0.34
+          },
+          {
+            "ingredientId": "fine-sea-salt-batter",
+            "name": "Fine Sea Salt (batter)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Fine Mediterranean Sea Salt Crystals",
+            "packageSize": "26.5 oz",
+            "packagePrice": 2.50,
+            "amount": 3,
+            "unit": "g",
+            "cost": 0.01
+          },
+          {
+            "ingredientId": "eggs",
+            "name": "Eggs (2 large)",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Grade A Large White Eggs",
+            "packageSize": "12 ct",
+            "packagePrice": 1.67,
+            "amount": 100,
+            "unit": "g",
+            "cost": 0.28
+          },
+          {
+            "ingredientId": "sour-cream-batter",
+            "name": "Sour Cream (batter)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Regular Sour Cream",
+            "packageSize": "16 oz",
+            "packagePrice": 2.40,
+            "amount": 100,
+            "unit": "g",
+            "cost": 0.53
+          },
+          {
+            "ingredientId": "neutral-oil",
+            "name": "Vegetable Oil",
+            "sourceType": "heb",
+            "sourceName": "Crisco Pure Vegetable Oil",
+            "packageSize": "40 oz",
+            "packagePrice": 4.97,
+            "amount": 60,
+            "unit": "g",
+            "cost": 0.26
+          },
+          {
+            "ingredientId": "espresso",
+            "name": "Espresso (2 shots)",
+            "sourceType": "heb",
+            "sourceName": "Bizzy Organic Medium Roast Double Espresso Shot",
+            "packageSize": "2 oz",
+            "packagePrice": 2.00,
+            "amount": 60,
+            "unit": "g",
+            "cost": 2.00
+          },
+          {
+            "ingredientId": "all-purpose-flour",
+            "name": "All-Purpose Flour",
+            "sourceType": "heb",
+            "sourceName": "King Arthur Unbleached All-Purpose Flour",
+            "packageSize": "5 lbs",
+            "packagePrice": 5.48,
+            "amount": 200,
+            "unit": "g",
+            "cost": 0.48
+          },
+          {
+            "ingredientId": "baking-soda",
+            "name": "Baking Soda",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Pure Baking Soda",
+            "packageSize": "16 oz",
+            "packagePrice": 0.89,
+            "amount": 5,
+            "unit": "g",
+            "cost": 0.01
+          },
+          {
+            "ingredientId": "add-in-banana",
+            "name": "Banana (add-in)",
+            "sourceType": "heb",
+            "sourceName": "Fresh Bunch of Bananas",
+            "packageSize": "avg 2.4 lbs",
+            "packagePrice": 1.20,
+            "amount": 100,
+            "unit": "g",
+            "cost": 0.11
+          },
+          {
+            "ingredientId": "dark-chocolate",
+            "name": "Dark Chocolate",
+            "sourceType": "heb",
+            "sourceName": "Baker's Bittersweet Chocolate Baking Bar",
+            "packageSize": "4 oz",
+            "packagePrice": 3.98,
+            "amount": 300,
+            "unit": "g",
+            "cost": 10.53
+          },
+          {
+            "ingredientId": "heavy-cream-ganache",
+            "name": "Heavy Cream (ganache)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Heavy Whipping Cream",
+            "packageSize": "32 oz",
+            "packagePrice": 4.59,
+            "amount": 150,
+            "unit": "g",
+            "cost": 0.76
+          },
+          {
+            "ingredientId": "unsalted-butter-ganache",
+            "name": "Unsalted Butter (ganache)",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Unsalted Butter Sticks",
+            "packageSize": "4 ct (1 lb)",
+            "packagePrice": 2.78,
+            "amount": 40,
+            "unit": "g",
+            "cost": 0.25
+          },
+          {
+            "ingredientId": "flaky-sea-salt",
+            "name": "Flaky Sea Salt",
+            "sourceType": "heb",
+            "sourceName": "Maldon Sea Salt Flakes",
+            "packageSize": "8.5 oz",
+            "packagePrice": 5.98,
+            "amount": 1,
+            "unit": "g",
+            "cost": 0.02
+          },
+          {
+            "ingredientId": "water-gelatin",
+            "name": "Water (gelatin bloom)",
+            "sourceType": "manual",
+            "sourceName": "Tap water",
+            "packageSize": "—",
+            "packagePrice": 0,
+            "amount": 50,
+            "unit": "g",
+            "cost": 0.00
+          },
+          {
+            "ingredientId": "gelatin",
+            "name": "Gelatin (unflavored)",
+            "sourceType": "heb",
+            "sourceName": "Knox Original Unflavored Gelatine Mix",
+            "packageSize": "4 ct",
+            "packagePrice": 2.84,
+            "amount": 7,
+            "unit": "g",
+            "cost": 0.71
+          },
+          {
+            "ingredientId": "heavy-cream-whip",
+            "name": "Heavy Cream (whipped cream)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Heavy Whipping Cream",
+            "packageSize": "32 oz",
+            "packagePrice": 4.59,
+            "amount": 325,
+            "unit": "g",
+            "cost": 1.64
+          },
+          {
+            "ingredientId": "powdered-sugar",
+            "name": "Powdered Sugar",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Confectioners Powdered Sugar",
+            "packageSize": "32 oz",
+            "packagePrice": 1.84,
+            "amount": 50,
+            "unit": "g",
+            "cost": 0.10
+          },
+          {
+            "ingredientId": "fine-sea-salt-whip",
+            "name": "Fine Sea Salt (whipped cream)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Fine Mediterranean Sea Salt Crystals",
+            "packageSize": "26.5 oz",
+            "packagePrice": 2.50,
+            "amount": 3,
+            "unit": "g",
+            "cost": 0.01
+          },
+          {
+            "ingredientId": "vanilla-whip",
+            "name": "Vanilla (whipped cream)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Madagascar Bourbon Vanilla Extract",
+            "packageSize": "4 oz",
+            "packagePrice": 9.98,
+            "amount": 4,
+            "unit": "g",
+            "cost": 0.34
+          },
+          {
+            "ingredientId": "sour-cream-whip",
+            "name": "Sour Cream (whipped cream)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Regular Sour Cream",
+            "packageSize": "16 oz",
+            "packagePrice": 2.40,
+            "amount": 320,
+            "unit": "g",
+            "cost": 1.69
+          }
+        ],
+        "total": 21.15,
+        "perServing": 1.32,
+        "servings": 16,
+        "note": "Dark chocolate is the largest cost driver at $10.53 (300g via Baker's Bittersweet bars). Sour cream whip reflects actual 320g used (80g short from container size)."
+      },
       "ingredients": [
         {
           "stageId": "BATTER",
