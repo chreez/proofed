@@ -730,14 +730,14 @@
           },
           {
             "ingredientId": "dark-chocolate",
-            "name": "Dark Chocolate",
+            "name": "Dark Chocolate Morsels",
             "sourceType": "heb",
-            "sourceName": "Baker's Bittersweet Chocolate Baking Bar",
-            "packageSize": "4 oz",
-            "packagePrice": 3.98,
+            "sourceName": "Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips",
+            "packageSize": "10 oz",
+            "packagePrice": 6.38,
             "amount": 300,
             "unit": "g",
-            "cost": 10.53
+            "cost": 6.75
           },
           {
             "ingredientId": "heavy-cream-ganache",
@@ -850,10 +850,10 @@
             "cost": 1.69
           }
         ],
-        "total": 21.15,
-        "perServing": 1.32,
+        "total": 17.37,
+        "perServing": 1.09,
         "servings": 16,
-        "note": "Dark chocolate is the largest cost driver at $10.53 (300g via Baker's Bittersweet bars). Sour cream whip reflects actual 320g used (80g short from container size)."
+        "note": "Dark chocolate is the largest cost driver at $6.75 (300g Ghirardelli 60% Bittersweet Morsels). Sour cream whip reflects actual 320g used (80g short from container size)."
       },
       "ingredients": [
         {
