@@ -1,0 +1,19 @@
+{
+  "recipeId": "banana-cake",
+  "date": "2026-10-21",
+  "processedAt": "2026-10-23T19:24:03.807Z",
+  "photos": [
+    {
+      "name": "cake-cooling-side-profile",
+      "thumb": "cake-cooling-side-profile-400w.webp",
+      "src": "cake-cooling-side-profile-800w.webp",
+      "summary": ""
+    },
+    {
+      "name": "cake-cooling-top-angle",
+      "thumb": "cake-cooling-top-angle-400w.webp",
+      "src": "cake-cooling-top-angle-800w.webp",
+      "summary": ""
+    }
+  ]
+}
