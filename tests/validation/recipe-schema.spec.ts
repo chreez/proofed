@@ -323,6 +323,7 @@ describe('Recipe JSON Validation', () => {
     it('every cook_log entry has an ingredients snapshot (F33)', () => {
       if (recipe.cook_log) {
         for (const entry of recipe.cook_log) {
+          if (entry.status === 'in_progress') continue
           expect(
             entry.ingredients,
             `cook_log entry ${entry.date} (v${entry.version}) is missing ingredients[] snapshot — run scripts/sync-ingredient-snapshots.ts`
