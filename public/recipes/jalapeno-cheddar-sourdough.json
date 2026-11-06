@@ -1138,42 +1138,42 @@
           {
             "id": "flour",
             "name": "Bread Flour",
-            "total": 550,
+            "total": 675,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "water",
             "name": "Water",
-            "total": 340,
+            "total": 415,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "starter",
             "name": "Active Sourdough Starter (100% hydration)",
-            "total": 110,
+            "total": 135,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "salt",
             "name": "Fine Sea Salt",
-            "total": 11,
+            "total": 14,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "milk-powder",
             "name": "Nonfat Milk Powder",
-            "total": 28,
+            "total": 34,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "brown-sugar",
             "name": "Brown Sugar",
-            "total": 31,
+            "total": 38,
             "unit": "g",
             "breakdown": null
           },
