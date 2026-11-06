@@ -16,7 +16,8 @@
     "prep_active_min": 58,
     "proof_passive_min": 1185,
     "oven_occupancy_min": 160,
-    "bake_min": 110
+    "bake_min": 110,
+    "version": "v3.0.1"
   },
   "config": {
     "early_check_percent": 0.8,
@@ -1137,42 +1138,42 @@
           {
             "id": "flour",
             "name": "Bread Flour",
-            "total": 675,
+            "total": 550,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "water",
             "name": "Water",
-            "total": 415,
+            "total": 340,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "starter",
             "name": "Active Sourdough Starter (100% hydration)",
-            "total": 135,
+            "total": 110,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "salt",
             "name": "Fine Sea Salt",
-            "total": 14,
+            "total": 11,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "milk-powder",
             "name": "Nonfat Milk Powder",
-            "total": 34,
+            "total": 28,
             "unit": "g",
             "breakdown": null
           },
           {
             "id": "brown-sugar",
             "name": "Brown Sugar",
-            "total": 38,
+            "total": 31,
             "unit": "g",
             "breakdown": null
           },
@@ -1195,16 +1196,16 @@
           {
             "id": "cheddar",
             "name": "Sharp Cheddar Cheese (block)",
-            "total": 454,
+            "total": 320,
             "unit": "g",
             "breakdown": [
               {
                 "label": "loaf 1",
-                "amount": 227
+                "amount": 160
               },
               {
                 "label": "loaf 2",
-                "amount": 227
+                "amount": 160
               }
             ]
           },
