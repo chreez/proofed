@@ -5669,7 +5669,7 @@
         "location": "Austin, TX",
         "date": "2026-06-27",
         "temp_high_f": 97.6,
-        "temp_low_f": 77.0,
+        "temp_low_f": 77,
         "humidity_avg_percent": 62,
         "condition": "Overcast",
         "source": "open-meteo"
@@ -5780,6 +5780,336 @@
         "perServing": 3.34,
         "servings": 2,
         "date": "2026-06-27"
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "start_date": "2026-10-27",
+      "version": "v2.1.4",
+      "summary": "Parallel two-recipe session Oct 27–28 — combined log for 2 bakes. Bread 1 (loaves 1–2) mixed in a square cambro, overnight rest before preshape; actual cheddar 212g sharp (ExperimentPanel ghost showed 320 but that was unintended). Batch 2 (loaves 3–4) ran cheddar-only sub — 233g sharp + 30g Tillamook medium — to compensate for omitted jalapeños.",
+      "notes": [
+        "Pre-bake kitchen temp 78.3°F (Oct 27, 8:50pm).",
+        "Tried mixing batch 1 in a square cambro.",
+        "Parallel session: batch 1 runs standard recipe; batch 2 omits jalapeños and subs extra cheese.",
+        "Overnight rest before preshape. Tempering dough Oct 28.",
+        "Batch 2 cheese decision: considered 181g Tillamook medium, revised to 233g sharp + 30g medium to avoid moisture overload without jalapeños.",
+        "Batch 1 cheddar weighed out: 212g sharp (ExperimentPanel showed 320g — unintended ghost state; actual was under the 227g/loaf baseline).",
+        "Batch 1 preshape weight: 424g."
+      ],
+      "photos": [],
+      "next_time": [],
+      "bake_notes": [
+        {
+          "timestamp": "2026-10-27T20:50:16Z",
+          "raw": "78.3",
+          "curated": "Pre-bake kitchen temp 78.3°F",
+          "notable": true,
+          "stepId": "_pre_bake",
+          "prompt": "Kitchen temp (°F)?",
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-10-28T19:26:24Z",
+          "raw": "starting another bake in between. trying out mixing in a square cambro. for second/parell bake using cheese.",
+          "curated": "Starting a parallel bake. Trying out mixing in a square cambro. Second/parallel bread will use a cheese-only approach.",
+          "notable": false,
+          "stepId": "_general",
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-10-28T19:26:55Z",
+          "raw": "these will be logged as two separate  bakes . did overnight rest before pre shape. tempering the dough now.",
+          "curated": "These will be logged as two separate bakes. Did overnight rest before preshape. Tempering the dough now.",
+          "notable": false,
+          "stepId": "_general",
+          "processing": "bulk_ferment"
+        },
+        {
+          "timestamp": "2026-10-28T19:31:49Z",
+          "raw": "for the parallel bread - using a cheese sub of 181 tillamook medium  - to account for the lost jalapeno. 250 remainder of the sharp. for total of a bit more cheese for lack of. actually hold. reassessing the amounts.",
+          "curated": "For the parallel bread, initially planned 181g Tillamook medium cheddar as a jalapeño substitute with 250g sharp — reconsidering the amounts.",
+          "notable": false,
+          "stepId": "_general",
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-10-28T19:32:40Z",
+          "raw": "let's do 233 grams sharp. and just 30g medium cheddar. don't want overload with moisture.",
+          "curated": "Batch 2 cheese finalized: 233g sharp + 30g medium (Tillamook). Keeping medium low to avoid moisture overload without jalapeños.",
+          "notable": true,
+          "stepId": "_general",
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-10-28T19:38:59Z",
+          "raw": "212 sharp actual",
+          "curated": "Batch 1 cheddar weighed: 212g sharp.",
+          "notable": true,
+          "stepId": "_general",
+          "processing": "prep"
+        },
+        {
+          "timestamp": "2026-10-28T20:05:57Z",
+          "raw": "weighing out for pre shape for bread 1 424",
+          "curated": "Batch 1 preshape weight: 424g.",
+          "notable": false,
+          "stepId": "_general",
+          "processing": "shaping"
+        }
+      ],
+      "bake_stats": {
+        "bulk_ambient_temps": [
+          {
+            "date": "2026-10-27",
+            "temp_f": 78.3,
+            "note": "pre-bake"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Mise en Place",
+          "ingredients": [
+            {
+              "id": "flour",
+              "name": "Bread Flour",
+              "total": 1100,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "water",
+              "name": "Water",
+              "total": 680,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "starter",
+              "name": "Active Sourdough Starter (100% hydration)",
+              "total": 220,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "salt",
+              "name": "Fine Sea Salt",
+              "total": 22,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "milk-powder",
+              "name": "Nonfat Milk Powder",
+              "total": 56,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "brown-sugar",
+              "name": "Brown Sugar",
+              "total": 62,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "jalapenos",
+              "name": "Fresh Jalapeños",
+              "total": 120,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "batch 1 (loaves 1–2)",
+                  "amount": 120
+                },
+                {
+                  "label": "batch 2 (loaves 3–4, cheese sub — no jalapeños)",
+                  "amount": 0
+                }
+              ]
+            },
+            {
+              "id": "cheddar",
+              "name": "Sharp Cheddar Cheese (block)",
+              "total": 475,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "batch 1 — sharp (loaves 1–2)",
+                  "amount": 212
+                },
+                {
+                  "label": "batch 2 — sharp (loaves 3–4)",
+                  "amount": 233
+                },
+                {
+                  "label": "batch 2 — medium/Tillamook (loaves 3–4)",
+                  "amount": 30
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stageId": "MIX",
+          "stageName": "Dough Mixing",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter (room temp)",
+              "total": 100,
+              "unit": "g",
+              "breakdown": null
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "location": "Austin, TX",
+        "date": "2026-10-28",
+        "temp_high_f": 79.4,
+        "temp_low_f": 63.2,
+        "humidity_avg_percent": 87,
+        "condition": "Drizzle",
+        "source": "open-meteo"
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "start_date": "2026-11-04",
+      "version": "v2.1.4",
+      "summary": "Standard two-loaf bake from Nov 4 mix. No in-session stats captured. 33 min covered at 425°F is dialed in for this oven; pull uncovered at desired browning (~15 min).",
+      "notes": [
+        "Mixed Nov 4, baked Nov 5.",
+        "Bake timing: 33 min covered at 425°F, then uncovered — pull at desired browning (~15 min in this oven).",
+        "Recipe bake times may need revision to reflect oven calibration."
+      ],
+      "photos": [],
+      "next_time": [
+        {
+          "text": "Recipe revision: 33 min covered is ideal for this oven; uncovered should pull at desired browning (~15 min at 425°F, use judgment). Current recipe bake times may not reflect this."
+        }
+      ],
+      "bake_notes": [],
+      "bake_stats": {
+        "bake_phases": [
+          {
+            "stage": "covered",
+            "temp_f": 425,
+            "duration_min": 33
+          },
+          {
+            "stage": "uncovered",
+            "temp_f": 425,
+            "duration_min": 15,
+            "note": "approximate — pull at desired browning"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Mise en Place",
+          "ingredients": [
+            {
+              "id": "flour",
+              "name": "Bread Flour",
+              "total": 550,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "water",
+              "name": "Water",
+              "total": 340,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "starter",
+              "name": "Active Sourdough Starter (100% hydration)",
+              "total": 110,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "salt",
+              "name": "Fine Sea Salt",
+              "total": 11,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "milk-powder",
+              "name": "Nonfat Milk Powder",
+              "total": 28,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "brown-sugar",
+              "name": "Brown Sugar",
+              "total": 31,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "jalapenos",
+              "name": "Fresh Jalapeños",
+              "total": 120,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "loaf 1",
+                  "amount": 60
+                },
+                {
+                  "label": "loaf 2",
+                  "amount": 60
+                }
+              ]
+            },
+            {
+              "id": "cheddar",
+              "name": "Sharp Cheddar Cheese (block)",
+              "total": 320,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "loaf 1",
+                  "amount": 160
+                },
+                {
+                  "label": "loaf 2",
+                  "amount": 160
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stageId": "MIX",
+          "stageName": "Dough Mixing",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter (room temp)",
+              "total": 50,
+              "unit": "g",
+              "breakdown": null
+            }
+          ]
+        }
+      ],
+      "weather": {
+        "location": "Austin, TX",
+        "date": "2026-11-05",
+        "temp_high_f": 79.8,
+        "temp_low_f": 54.3,
+        "humidity_avg_percent": 74,
+        "condition": "Overcast",
+        "source": "open-meteo"
       }
     }
   ]
