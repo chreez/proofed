@@ -5974,6 +5974,10 @@
         "humidity_avg_percent": 87,
         "condition": "Drizzle",
         "source": "open-meteo"
+      },
+      "actual_yield": {
+        "value": 4,
+        "unit": "loaves"
       }
     },
     {
@@ -6111,6 +6115,10 @@
         "humidity_avg_percent": 74,
         "condition": "Overcast",
         "source": "open-meteo"
+      },
+      "actual_yield": {
+        "value": 2,
+        "unit": "loaves"
       }
     },
     {
