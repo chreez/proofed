@@ -6122,15 +6122,154 @@
       }
     },
     {
-      "date": "2026-11-06",
+      "date": "2026-11-07",
       "start_date": "2026-11-06",
       "version": "v3.0.1",
-      "status": "in_progress",
-      "summary": null,
-      "notes": [],
+      "summary": "Failure bake — only ~2 folds before having to leave; fridge time unknown (wife placed in fridge). Both loaves underproofed with poor inclusion distribution. Patience and an earlier start are key.",
+      "notes": [
+        "Only ~2 folds completed before needing to leave — insufficient bulk development.",
+        "Fridge time unknown — wife placed loaves in fridge.",
+        "Both loaves came out underproofed.",
+        "Poor distribution of inclusions (cheese and jalapeños).",
+        "Lesson: patience and starting earlier are key."
+      ],
       "photos": [],
-      "next_time": [],
-      "bake_notes": []
+      "next_time": [
+        {
+          "text": "Start earlier — 2 folds is not enough. Full bulk needs more time and at minimum 3–4 folds before cold retard."
+        },
+        {
+          "text": "Do not start if you cannot stay for the full bulk session, or plan handoff explicitly (fold schedule + fridge time written down)."
+        }
+      ],
+      "bake_notes": [
+        {
+          "timestamp": "2026-11-08T00:00:00Z",
+          "raw": "only about 2 folds before needing to leave",
+          "notable": true,
+          "processing": "bulk_ferment"
+        },
+        {
+          "timestamp": "2026-11-08T00:00:01Z",
+          "raw": "unsure of time placed in fridge because wife placed it in fridge",
+          "notable": true,
+          "processing": "bulk_ferment"
+        },
+        {
+          "timestamp": "2026-11-08T00:00:02Z",
+          "raw": "both loaves were pretty underproofed and had bad distribution of materials",
+          "notable": true,
+          "processing": "result"
+        },
+        {
+          "timestamp": "2026-11-08T00:00:03Z",
+          "raw": "patience is key and starting earlier",
+          "notable": true,
+          "processing": "result"
+        }
+      ],
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Mise en Place",
+          "ingredients": [
+            {
+              "id": "flour",
+              "name": "Bread Flour",
+              "total": 675,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "water",
+              "name": "Water",
+              "total": 415,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "starter",
+              "name": "Active Sourdough Starter (100% hydration)",
+              "total": 135,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "salt",
+              "name": "Fine Sea Salt",
+              "total": 14,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "milk-powder",
+              "name": "Nonfat Milk Powder",
+              "total": 34,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "brown-sugar",
+              "name": "Brown Sugar",
+              "total": 38,
+              "unit": "g",
+              "breakdown": null
+            },
+            {
+              "id": "jalapenos",
+              "name": "Fresh Jalapeños",
+              "total": 120,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "loaf 1",
+                  "amount": 60
+                },
+                {
+                  "label": "loaf 2",
+                  "amount": 60
+                }
+              ]
+            },
+            {
+              "id": "cheddar",
+              "name": "Sharp Cheddar Cheese (block)",
+              "total": 320,
+              "unit": "g",
+              "breakdown": [
+                {
+                  "label": "loaf 1",
+                  "amount": 160
+                },
+                {
+                  "label": "loaf 2",
+                  "amount": 160
+                }
+              ]
+            },
+            {
+              "id": "butter",
+              "name": "Unsalted Butter (softened)",
+              "total": 50,
+              "unit": "g",
+              "breakdown": null
+            }
+          ]
+        }
+      ],
+      "actual_yield": {
+        "value": 2,
+        "unit": "loaves"
+      },
+      "weather": {
+        "location": "Austin, TX",
+        "date": "2026-11-07",
+        "temp_high_f": 71.6,
+        "temp_low_f": 55.8,
+        "humidity_avg_percent": 79,
+        "condition": "Drizzle",
+        "source": "open-meteo"
+      }
     }
   ]
 }
