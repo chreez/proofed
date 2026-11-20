@@ -5571,10 +5571,19 @@
         "Discard substitution: 160g used instead of scaled 240g (80g short). No other compensation \u2014 accepting stiffer dough and slightly less tang.",
         "Egg yolks: 5 yolks (90g) instead of scaled 86g \u2014 slight over, within tolerance.",
         "Test bake 2026-11-20 \u2014 dough cold-rested 2 days. 36 cookies yielded (estimated 37).",
-        "Baked at 17 minutes \u2014 recipe says 12-14 min. Check results for overbake.",
-        "A/B shaping test: some cookies hand-rolled into balls, others left flat (cut face from scoop). Comparing spread behavior."
+        "Pulled at 15 minutes (1 min over recipe 12-14 min range).",
+        "A/B shaping test: some cookies hand-rolled into balls, others left flat (cut face from scoop). Comparing spread behavior.",
+        "Bake completed 2026-11-20 12:35pm. Resting 15 minutes on tray."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "name": "cookies-resting-on-tray",
+          "src": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-resting-on-tray-800w.webp",
+          "thumb": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-resting-on-tray-400w.webp",
+          "alt": "Five cookies resting on parchment-lined sheet pan \u2014 four full-size hand-rolled with flaky salt, one smaller flat-cut scoop cookie in center. A/B shaping test batch.",
+          "usage": "process"
+        }
+      ],
       "next_time": [],
       "summary": null,
       "actual_yield": 36
