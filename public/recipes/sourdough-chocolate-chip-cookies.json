@@ -25,7 +25,7 @@
       "itemsPerBatch": 6
     }
   },
-  "version": "v2.6.0",
+  "version": "v2.7.0",
   "change_log": [
     {
       "version": "v1.0.0",
@@ -1788,6 +1788,169 @@
           ]
         }
       ]
+    },
+    {
+      "version": "v2.7.0",
+      "date": "2026-11-20",
+      "summary": "Standardize Ghirardelli Semi-Sweet for press-in tops \u2014 better finish than Nestl\u00e9 for visible chips.",
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Brown Butter & Mix Dough",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter",
+              "total": 225,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "6/7 agents confirmed 225-227g browned butter as consensus"
+            },
+            {
+              "id": "dark-brown-sugar",
+              "name": "Dark Brown Sugar",
+              "total": 210,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across sources; 2:1 brown-to-white ratio"
+            },
+            {
+              "id": "granulated-sugar",
+              "name": "Granulated Sugar",
+              "total": 96,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Provides crispness and spread balance"
+            },
+            {
+              "id": "egg-yolks",
+              "name": "Egg Yolks (large)",
+              "total": 54,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Yolks only removes excess moisture; validated by JennyBlogs bake-off winner"
+            },
+            {
+              "id": "sourdough-discard",
+              "name": "Sourdough Discard (100% hydration)",
+              "total": 150,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "100-150g sweet spot for overnight ferment; discard preferred over active"
+            },
+            {
+              "id": "vanilla",
+              "name": "Vanilla Extract",
+              "total": 13,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "1 tbsp; bean paste upgrade recommended"
+            },
+            {
+              "id": "ap-flour",
+              "name": "All-Purpose Flour",
+              "total": 150,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "AP-dominant blend"
+            },
+            {
+              "id": "bread-flour",
+              "name": "Bread Flour",
+              "total": 70,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "AP+bread blend is our v1 differentiator; most blogs use AP only but KAB and Edd Kimber validate the blend"
+            },
+            {
+              "id": "einkorn-flour",
+              "name": "Einkorn Flour (Barton Springs Mill)",
+              "total": 100,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Preferred swap: 50g from AP + 50g from bread per batch. Tested across multiple double-batch bakes."
+            },
+            {
+              "id": "baking-soda",
+              "name": "Baking Soda",
+              "total": 5,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Reacts with sourdough acid for lift and browning"
+            },
+            {
+              "id": "baking-powder",
+              "name": "Baking Powder",
+              "total": 2,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Insurance lift; some recipes omit"
+            },
+            {
+              "id": "fine-sea-salt",
+              "name": "Fine Sea Salt",
+              "total": 6,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Consistent across sources"
+            },
+            {
+              "id": "chocolate-primary",
+              "name": "Semisweet Chocolate Chips (e.g. Nestl\u00e9 Toll House)",
+              "total": 150,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Bulk fold chocolate. 150g semisweet half of the 300g fold."
+            },
+            {
+              "id": "chocolate-accent",
+              "name": "Dark Chocolate Chips (e.g. Ghirardelli 60% Bittersweet)",
+              "total": 150,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Darker accent fold chocolate. 150g dark half of the 300g fold. Guittard 64% bar (Central Market) is the top-ranked alternative."
+            },
+            {
+              "id": "flaky-salt",
+              "name": "Flaky Sea Salt (Maldon)",
+              "total": 2,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across every source"
+            }
+          ]
+        },
+        {
+          "stageId": "BAKE",
+          "stageName": "Bake",
+          "ingredients": [
+            {
+              "id": "chocolate-tops",
+              "name": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
+              "total": 50,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Press into tops of shaped cookies before baking. Ghirardelli Semi-Sweet preferred over Nestl\u00e9 for tops \u2014 better finish on the visible chips."
+            }
+          ]
+        }
+      ]
     }
   ],
   "vessels": [
@@ -1994,12 +2157,12 @@
         "ingredients": [
           {
             "id": "chocolate-tops",
-            "name": "Semisweet Chocolate Chips",
+            "name": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
             "total": 50,
             "unit": "g",
             "breakdown": null,
-            "confidence": "medium",
-            "rationale": "Press into tops of shaped cookies before baking. Kept separate from fold chocolate \u2014 gathered at bake time, not with dough ingredients."
+            "confidence": "high",
+            "rationale": "Press into tops of shaped cookies before baking. Ghirardelli Semi-Sweet preferred over Nestl\u00e9 for tops \u2014 better finish on the visible chips."
           }
         ]
       },
@@ -5562,7 +5725,7 @@
     {
       "date": "2026-11-18",
       "start_date": "2026-11-17",
-      "version": "v2.6.0",
+      "version": "v2.7.0",
       "multiplier": 1.6,
       "notes": [
         "Brown butter made 2026-11-17 (night before mix).",
@@ -5574,7 +5737,8 @@
         "A/B shaping test: some cookies hand-rolled into balls, others left flat (cut face from scoop). Comparing spread behavior.",
         "Bake completed 2026-11-20 12:35pm. Resting 15 minutes on tray.",
         "Tasted good after 15-min tray rest. Pulled by color judgment, not timer \u2014 better than previous over-dark bakes.",
-        "Next time: mark tray to distinguish hand-rolled vs flat-cut scoop for A/B spread comparison."
+        "Next time: mark tray to distinguish hand-rolled vs flat-cut scoop for A/B spread comparison.",
+        "Press-in tops: used Ghirardelli Semi-Sweet chips instead of Nestl\u00e9 \u2014 may standardize this as the go-to for tops."
       ],
       "photos": [
         {
@@ -5762,12 +5926,12 @@
             "ingredientId": "chocolate-tops",
             "name": "Semisweet Chocolate Chips (press-in tops)",
             "sourceType": "heb",
-            "sourceName": "Nestle Toll House Semi Sweet Chocolate Chips",
+            "sourceName": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
             "amount": 80,
             "unit": "g",
             "packageSize": "12 oz",
-            "packagePrice": 4.68,
-            "cost": 1.1
+            "packagePrice": 6.38,
+            "cost": 1.5
           },
           {
             "ingredientId": "flaky-salt",
@@ -5781,8 +5945,8 @@
             "cost": 0.07
           }
         ],
-        "total": 21.04,
-        "perServing": 0.96,
+        "total": 21.44,
+        "perServing": 0.97,
         "servings": 22,
         "estimatedAt": "2026-11-20"
       },
