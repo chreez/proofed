@@ -250,6 +250,16 @@
         "packageSize": "8.5 oz",
         "updatedAt": "2026-09-23"
       }
+    },
+    "butter": {
+      "lastUsed": {
+        "name": "Central Market European Style Unsalted Butter Sticks",
+        "brand": "Central Market",
+        "sizeGrams": 453.59,
+        "packagePrice": 5.98,
+        "packageSize": "4 ct (1 lb)",
+        "updatedAt": "2026-11-20"
+      }
     }
   }
 }

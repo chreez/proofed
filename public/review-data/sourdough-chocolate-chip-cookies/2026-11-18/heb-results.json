@@ -1,0 +1,196 @@
+{
+  "recipeId": "sourdough-chocolate-chip-cookies",
+  "date": "2026-11-18",
+  "storeId": 218,
+  "ingredients": [
+    {
+      "ingredientId": "butter",
+      "name": "Unsalted Butter",
+      "recipeAmount": 360,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Hill Country Fare Unsalted Butter Sticks", "brand": "Hill Country Fare", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 2.78, "salePrice": null, "unitPrice": "$0.17/oz", "inStock": true },
+        { "name": "H-E-B Sweet Cream Unsalted Butter Sticks", "brand": "H-E-B", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 3.98, "salePrice": null, "unitPrice": "$0.25/oz", "inStock": true },
+        { "name": "Falfurrias Unsalted Butter Sticks", "brand": "Falfurrias", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 3.84, "salePrice": null, "unitPrice": "$0.24/oz", "inStock": true },
+        { "name": "Challenge Unsalted Butter Sticks", "brand": "Challenge", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 3.84, "salePrice": null, "unitPrice": "$0.24/oz", "inStock": true },
+        { "name": "Land O Lakes Unsalted Sweet Butter Sticks", "brand": "Land O Lakes", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 4.46, "salePrice": null, "unitPrice": "$0.28/oz", "inStock": true },
+        { "name": "Tillamook Unsalted Extra Creamy Butter Sticks", "brand": "Tillamook", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 4.87, "salePrice": null, "unitPrice": "$0.30/oz", "inStock": true },
+        { "name": "Central Market European Style Unsalted Butter Sticks", "brand": "Central Market", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 5.98, "salePrice": null, "unitPrice": "$0.37/oz", "inStock": true },
+        { "name": "Kerrygold Unsalted Pure Irish Butter Sticks", "brand": "Kerrygold", "size": "4 ct (1 lb)", "sizeGrams": 453.59, "price": 9.27, "salePrice": null, "unitPrice": "$0.58/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "dark-brown-sugar",
+      "name": "Dark Brown Sugar",
+      "recipeAmount": 336,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "H-E-B Dark Brown Sugar", "brand": "H-E-B", "size": "32 oz", "sizeGrams": 907.2, "price": 2.42, "salePrice": null, "unitPrice": "$0.08/oz", "inStock": true },
+        { "name": "Imperial Sugar Pure Cane Dark Brown Sugar", "brand": "Imperial Sugar", "size": "2 lbs", "sizeGrams": 907.18, "price": 2.82, "salePrice": null, "unitPrice": "$0.09/oz", "inStock": true },
+        { "name": "C&H Premium Pure Cane Dark Brown Sugar", "brand": "C&H", "size": "2 lbs", "sizeGrams": 907.18, "price": 2.82, "salePrice": null, "unitPrice": "$0.09/oz", "inStock": true },
+        { "name": "Wholesome Organic Dark Brown Sugar", "brand": "Wholesome", "size": "1.5 lb", "sizeGrams": 680.39, "price": 5.40, "salePrice": null, "unitPrice": "$0.22/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "granulated-sugar",
+      "name": "Granulated Sugar",
+      "recipeAmount": 154,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Hill Country Fare Granulated Sugar", "brand": "Hill Country Fare", "size": "4 lbs", "sizeGrams": 1814.37, "price": 2.54, "salePrice": null, "unitPrice": "$0.04/oz", "inStock": true },
+        { "name": "H-E-B Pure Cane Extra Fine Granulated Sugar", "brand": "H-E-B", "size": "4 lbs", "sizeGrams": 1814.37, "price": 3.54, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true },
+        { "name": "Imperial Sugar Extra Fine Granulated Pure Cane Sugar", "brand": "Imperial Sugar", "size": "4 lbs", "sizeGrams": 1814.37, "price": 3.62, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true },
+        { "name": "C&H Premium Pure Cane Granulated Sugar", "brand": "C&H", "size": "4 lbs", "sizeGrams": 1814.37, "price": 3.94, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "egg-yolks",
+      "name": "Egg Yolks (large)",
+      "recipeAmount": 90,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Sunups Grade A Large White Eggs", "brand": "Sunups", "size": "12 ct", "sizeGrams": 600, "price": 1.46, "salePrice": null, "unitPrice": "$0.12/ct", "inStock": true },
+        { "name": "Hill Country Fare Grade A Large White Eggs", "brand": "Hill Country Fare", "size": "12 ct", "sizeGrams": 600, "price": 1.67, "salePrice": null, "unitPrice": "$0.14/ct", "inStock": true },
+        { "name": "Hill Country Fare Grade A Large White Eggs", "brand": "Hill Country Fare", "size": "18 ct", "sizeGrams": 900, "price": 2.47, "salePrice": null, "unitPrice": "$0.14/ct", "inStock": true },
+        { "name": "H-E-B Grade AA Cage Free Large White Eggs", "brand": "H-E-B", "size": "12 ct", "sizeGrams": 600, "price": 2.86, "salePrice": null, "unitPrice": "$0.24/ct", "inStock": true },
+        { "name": "Vital Farms Pasture Raised Large Brown Eggs", "brand": "Vital Farms", "size": "12 ct", "sizeGrams": 600, "price": 7.46, "salePrice": null, "unitPrice": "$0.62/ct", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "sourdough-discard",
+      "name": "Sourdough Discard (100% hydration)",
+      "recipeAmount": 160,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Home-maintained starter discard (free)", "brand": "Pantry", "size": "pantry", "sizeGrams": 0, "price": 0.00, "salePrice": null, "unitPrice": "free", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "vanilla",
+      "name": "Vanilla Extract",
+      "recipeAmount": 21,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "H-E-B Pure Madagascar Bourbon Vanilla Extract", "brand": "H-E-B", "size": "4 oz", "sizeGrams": 113.4, "price": 9.98, "salePrice": null, "unitPrice": "$2.50/oz", "inStock": true },
+        { "name": "Adams Best Twice as Strong Vanilla Extract", "brand": "Adams", "size": "4 oz", "sizeGrams": 113.4, "price": 7.78, "salePrice": null, "unitPrice": "$1.94/oz", "inStock": true },
+        { "name": "Watkins Original Gourmet Baking Vanilla", "brand": "Watkins", "size": "8 oz", "sizeGrams": 226.8, "price": 8.88, "salePrice": null, "unitPrice": "$1.11/fl oz", "inStock": true },
+        { "name": "McCormick Pure Vanilla Extract", "brand": "McCormick", "size": "2 fl oz", "sizeGrams": 56.7, "price": 6.68, "salePrice": null, "unitPrice": "$3.34/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "ap-flour",
+      "name": "All-Purpose Flour",
+      "recipeAmount": 240,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Hill Country Fare Enriched Bleached All-Purpose Flour", "brand": "Hill Country Fare", "size": "5 lbs", "sizeGrams": 2267.96, "price": 1.95, "salePrice": null, "unitPrice": "$0.02/oz", "inStock": true },
+        { "name": "H-E-B The Baker's Scoop Unbleached All-Purpose Flour", "brand": "H-E-B", "size": "5 lbs", "sizeGrams": 2267.96, "price": 3.78, "salePrice": null, "unitPrice": "$0.05/oz", "inStock": true },
+        { "name": "King Arthur Unbleached All-Purpose Flour", "brand": "King Arthur", "size": "5 lbs", "sizeGrams": 2267.96, "price": 5.48, "salePrice": null, "unitPrice": "$0.07/oz", "inStock": true },
+        { "name": "Bob's Red Mill Unbleached White All-Purpose Flour", "brand": "Bob's Red Mill", "size": "5 lbs", "sizeGrams": 2267.96, "price": 4.98, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "bread-flour",
+      "name": "Bread Flour",
+      "recipeAmount": 112,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "H-E-B The Baker's Scoop Bread Flour", "brand": "H-E-B", "size": "5 lbs", "sizeGrams": 2267.96, "price": 3.78, "salePrice": null, "unitPrice": "$0.05/oz", "inStock": true },
+        { "name": "King Arthur Unbleached Bread Flour", "brand": "King Arthur", "size": "5 lbs", "sizeGrams": 2267.96, "price": 5.98, "salePrice": null, "unitPrice": "$0.07/oz", "inStock": true },
+        { "name": "Central Market Unbleached Bread Flour", "brand": "Central Market", "size": "5 lbs", "sizeGrams": 2267.96, "price": 4.88, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true },
+        { "name": "Bob's Red Mill Artisan Bread Flour", "brand": "Bob's Red Mill", "size": "5 lb", "sizeGrams": 2267.96, "price": 6.13, "salePrice": null, "unitPrice": "$0.08/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "einkorn-flour",
+      "name": "Einkorn Flour (Barton Springs Mill)",
+      "recipeAmount": 160,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "BSM Einkorn Flour (certified organic) — 2.5 lb", "brand": "Barton Springs Mill", "size": "2.5 lb", "sizeGrams": 1133.98, "price": 16.00, "salePrice": null, "unitPrice": "$0.45/oz", "inStock": true },
+        { "name": "BSM Einkorn Flour (certified organic) — 5 lb", "brand": "Barton Springs Mill", "size": "5 lb", "sizeGrams": 2267.96, "price": 22.00, "salePrice": null, "unitPrice": "$0.31/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "baking-soda",
+      "name": "Baking Soda",
+      "recipeAmount": 8,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Hill Country Fare Pure Baking Soda", "brand": "Hill Country Fare", "size": "16 oz", "sizeGrams": 453.59, "price": 0.89, "salePrice": null, "unitPrice": "$0.06/oz", "inStock": true },
+        { "name": "Arm & Hammer Pure Baking Soda", "brand": "Arm & Hammer", "size": "8 oz", "sizeGrams": 226.8, "price": 0.82, "salePrice": null, "unitPrice": "$0.10/oz", "inStock": true },
+        { "name": "Arm & Hammer Pure Baking Soda", "brand": "Arm & Hammer", "size": "1 lb", "sizeGrams": 453.59, "price": 1.52, "salePrice": null, "unitPrice": "$0.10/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "baking-powder",
+      "name": "Baking Powder",
+      "recipeAmount": 3,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Hill Country Fare Double Acting Baking Powder", "brand": "Hill Country Fare", "size": "8.1 oz", "sizeGrams": 229.64, "price": 2.08, "salePrice": null, "unitPrice": "$0.26/oz", "inStock": true },
+        { "name": "H-E-B Double Acting Baking Powder", "brand": "H-E-B", "size": "8.1 oz", "sizeGrams": 229.64, "price": 2.78, "salePrice": null, "unitPrice": "$0.34/oz", "inStock": true },
+        { "name": "Clabber Girl Double Acting Baking Powder", "brand": "Clabber Girl", "size": "8.1 oz", "sizeGrams": 229.64, "price": 2.88, "salePrice": null, "unitPrice": "$0.36/oz", "inStock": true },
+        { "name": "Rumford Aluminum-Free Baking Powder", "brand": "Rumford", "size": "8.1 oz", "sizeGrams": 229.64, "price": 3.12, "salePrice": null, "unitPrice": "$0.39/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "fine-sea-salt",
+      "name": "Fine Sea Salt",
+      "recipeAmount": 10,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "H-E-B Fine Mediterranean Sea Salt Crystals", "brand": "H-E-B", "size": "26.5 oz", "sizeGrams": 751.28, "price": 2.50, "salePrice": null, "unitPrice": "$0.09/oz", "inStock": true },
+        { "name": "Morton Fine Sea Salt", "brand": "Morton", "size": "17.6 oz", "sizeGrams": 498.96, "price": 2.98, "salePrice": null, "unitPrice": "$0.17/oz", "inStock": true },
+        { "name": "Morton Natural All-Purpose Sea Salt", "brand": "Morton", "size": "26 oz", "sizeGrams": 737.1, "price": 3.00, "salePrice": null, "unitPrice": "$0.12/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "chocolate-primary",
+      "name": "Semisweet Chocolate Chips (Nestlé Toll House)",
+      "recipeAmount": 240,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "36 oz", "sizeGrams": 1020.6, "price": 10.88, "salePrice": null, "unitPrice": "$0.30/oz", "inStock": true },
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "24 oz", "sizeGrams": 680.4, "price": 7.97, "salePrice": null, "unitPrice": "$0.33/oz", "inStock": true },
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "12 oz", "sizeGrams": 340.2, "price": 4.68, "salePrice": null, "unitPrice": "$0.39/oz", "inStock": true },
+        { "name": "Hershey's Semi Sweet Chocolate Baking Chips", "brand": "Hershey's", "size": "12 oz", "sizeGrams": 340.2, "price": 4.48, "salePrice": null, "unitPrice": "$0.37/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "chocolate-accent",
+      "name": "Dark Chocolate Chips (Ghirardelli 60% Bittersweet)",
+      "recipeAmount": 240,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips", "brand": "Ghirardelli", "size": "10 oz", "sizeGrams": 283.5, "price": 6.38, "salePrice": null, "unitPrice": "$6.38/ea", "inStock": true },
+        { "name": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips", "brand": "Ghirardelli", "size": "12 oz", "sizeGrams": 340.2, "price": 6.38, "salePrice": null, "unitPrice": "$0.53/oz", "inStock": true },
+        { "name": "H-E-B Organics 70% Cacao Bitter-Sweet Chocolate Baking Chips", "brand": "H-E-B Organics", "size": "10 oz", "sizeGrams": 283.5, "price": 6.28, "salePrice": null, "unitPrice": "$0.63/oz", "inStock": true },
+        { "name": "Guittard Semi Sweet Dark Chocolate Chips", "brand": "Guittard", "size": "9 oz", "sizeGrams": 255.15, "price": 6.98, "salePrice": null, "unitPrice": "$0.78/oz", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "chocolate-tops",
+      "name": "Semisweet Chocolate Chips (press-in tops)",
+      "recipeAmount": 80,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "36 oz", "sizeGrams": 1020.6, "price": 10.88, "salePrice": null, "unitPrice": "$0.30/oz", "inStock": true },
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "24 oz", "sizeGrams": 680.4, "price": 7.97, "salePrice": null, "unitPrice": "$0.33/oz", "inStock": true },
+        { "name": "Nestle Toll House Semi Sweet Chocolate Chips", "brand": "Nestle", "size": "12 oz", "sizeGrams": 340.2, "price": 4.68, "salePrice": null, "unitPrice": "$0.39/oz", "inStock": true },
+        { "name": "Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips", "brand": "Ghirardelli", "size": "10 oz", "sizeGrams": 283.5, "price": 6.38, "salePrice": null, "unitPrice": "$6.38/ea", "inStock": true }
+      ]
+    },
+    {
+      "ingredientId": "flaky-salt",
+      "name": "Flaky Sea Salt (Maldon)",
+      "recipeAmount": 3,
+      "recipeUnit": "g",
+      "products": [
+        { "name": "Maldon Sea Salt Flakes", "brand": "Maldon", "size": "8.5 oz", "sizeGrams": 241.0, "price": 5.98, "salePrice": null, "unitPrice": "$0.70/oz", "inStock": true },
+        { "name": "Falksalt Natural Sea Salt Flakes", "brand": "Falksalt", "size": "8.8 oz", "sizeGrams": 249.48, "price": 4.98, "salePrice": null, "unitPrice": "$0.57/oz", "inStock": true },
+        { "name": "Maldon Smoked Sea Salt Flakes", "brand": "Maldon", "size": "4.4 oz", "sizeGrams": 124.74, "price": 4.38, "salePrice": null, "unitPrice": "$1.00/oz", "inStock": true }
+      ]
+    }
+  ]
+}

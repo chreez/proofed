@@ -5563,7 +5563,6 @@
       "date": "2026-11-18",
       "start_date": "2026-11-17",
       "version": "v2.6.0",
-      "status": "in_progress",
       "multiplier": 1.6,
       "notes": [
         "Brown butter made 2026-11-17 (night before mix).",
@@ -5573,20 +5572,378 @@
         "Test bake 2026-11-20 \u2014 dough cold-rested 2 days. 36 cookies yielded (estimated 37).",
         "Pulled at 15 minutes (1 min over recipe 12-14 min range).",
         "A/B shaping test: some cookies hand-rolled into balls, others left flat (cut face from scoop). Comparing spread behavior.",
-        "Bake completed 2026-11-20 12:35pm. Resting 15 minutes on tray."
+        "Bake completed 2026-11-20 12:35pm. Resting 15 minutes on tray.",
+        "Tasted good after 15-min tray rest. Pulled by color judgment, not timer \u2014 better than previous over-dark bakes.",
+        "Next time: mark tray to distinguish hand-rolled vs flat-cut scoop for A/B spread comparison."
       ],
       "photos": [
+        {
+          "name": "cookies-on-counter",
+          "src": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-on-counter-800w.webp",
+          "thumb": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-on-counter-400w.webp",
+          "alt": "Portioning stage \u2014 baker giving thumbs up in black gloves over a full silicone mat sheet pan of raw dough balls. Scale visible in frame. 1.6\u00d7 batch, 36 cookies portioned before baking.",
+          "usage": "process"
+        },
         {
           "name": "cookies-resting-on-tray",
           "src": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-resting-on-tray-800w.webp",
           "thumb": "/images/sourdough-chocolate-chip-cookies/2026-11-18/cookies-resting-on-tray-400w.webp",
-          "alt": "Five cookies resting on parchment-lined sheet pan \u2014 four full-size hand-rolled with flaky salt, one smaller flat-cut scoop cookie in center. A/B shaping test batch.",
-          "usage": "process"
+          "alt": "Five cookies resting on parchment-lined sheet pan \u2014 four full-size with flaky salt and chocolate chips, one smaller flat-cut scoop cookie in center. Golden brown edges.",
+          "usage": "hero"
         }
       ],
-      "next_time": [],
-      "summary": null,
-      "actual_yield": 36
+      "next_time": [
+        {
+          "text": "Mark tray sections before baking to track A/B shaping method (hand-rolled vs flat-cut scoop) for spread comparison."
+        },
+        {
+          "text": "Pull by color (light golden brown edge), not by timer \u2014 15 min worked well this bake."
+        }
+      ],
+      "summary": "Good 2-day cold rest bake at 1.6\u00d7 \u2014 pulled by color not time at 15 min, better result than previous over-dark bakes. 36 cookies, dough slightly stiffer from reduced discard (160g vs 240g scaled).",
+      "actual_yield": 36,
+      "cost": {
+        "items": [
+          {
+            "ingredientId": "butter",
+            "name": "Unsalted Butter",
+            "sourceType": "heb",
+            "sourceName": "Central Market European Style Unsalted Butter Sticks",
+            "amount": 360,
+            "unit": "g",
+            "packageSize": "4 ct (1 lb)",
+            "packagePrice": 5.98,
+            "cost": 4.75
+          },
+          {
+            "ingredientId": "dark-brown-sugar",
+            "name": "Dark Brown Sugar",
+            "sourceType": "heb",
+            "sourceName": "Imperial Sugar Pure Cane Dark Brown Sugar",
+            "amount": 336,
+            "unit": "g",
+            "packageSize": "2 lbs",
+            "packagePrice": 2.82,
+            "cost": 1.04
+          },
+          {
+            "ingredientId": "granulated-sugar",
+            "name": "Granulated Sugar",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Cane Extra Fine Granulated Sugar",
+            "amount": 154,
+            "unit": "g",
+            "packageSize": "4 lbs",
+            "packagePrice": 3.54,
+            "cost": 0.3
+          },
+          {
+            "ingredientId": "egg-yolks",
+            "name": "Egg Yolks (large)",
+            "sourceType": "heb",
+            "sourceName": "Sunups Grade A Large White Eggs",
+            "amount": 90,
+            "unit": "g",
+            "packageSize": "12 ct",
+            "packagePrice": 1.46,
+            "cost": 0.22
+          },
+          {
+            "ingredientId": "sourdough-discard",
+            "name": "Sourdough Discard",
+            "sourceType": "rate",
+            "sourceName": "Home-maintained starter discard (free)",
+            "amount": 160,
+            "unit": "g",
+            "packageSize": "pantry",
+            "packagePrice": 0,
+            "cost": 0.0
+          },
+          {
+            "ingredientId": "vanilla",
+            "name": "Vanilla Extract",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Madagascar Bourbon Vanilla Extract",
+            "amount": 21,
+            "unit": "g",
+            "packageSize": "4 oz",
+            "packagePrice": 9.98,
+            "cost": 1.85
+          },
+          {
+            "ingredientId": "ap-flour",
+            "name": "All-Purpose Flour",
+            "sourceType": "heb",
+            "sourceName": "King Arthur Unbleached All-Purpose Flour",
+            "amount": 240,
+            "unit": "g",
+            "packageSize": "5 lbs",
+            "packagePrice": 5.48,
+            "cost": 0.58
+          },
+          {
+            "ingredientId": "bread-flour",
+            "name": "Bread Flour",
+            "sourceType": "heb",
+            "sourceName": "King Arthur Unbleached Bread Flour",
+            "amount": 112,
+            "unit": "g",
+            "packageSize": "5 lbs",
+            "packagePrice": 5.98,
+            "cost": 0.3
+          },
+          {
+            "ingredientId": "einkorn-flour",
+            "name": "Einkorn Flour (Barton Springs Mill)",
+            "sourceType": "heb",
+            "sourceName": "BSM Einkorn Flour (certified organic) \u2014 2.5 lb",
+            "amount": 160,
+            "unit": "g",
+            "packageSize": "2.5 lb",
+            "packagePrice": 16.0,
+            "cost": 2.26
+          },
+          {
+            "ingredientId": "baking-soda",
+            "name": "Baking Soda",
+            "sourceType": "heb",
+            "sourceName": "Arm & Hammer Pure Baking Soda",
+            "amount": 8,
+            "unit": "g",
+            "packageSize": "8 oz",
+            "packagePrice": 0.82,
+            "cost": 0.03
+          },
+          {
+            "ingredientId": "baking-powder",
+            "name": "Baking Powder",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Double Acting Baking Powder",
+            "amount": 3,
+            "unit": "g",
+            "packageSize": "8.1 oz",
+            "packagePrice": 2.08,
+            "cost": 0.03
+          },
+          {
+            "ingredientId": "fine-sea-salt",
+            "name": "Fine Sea Salt",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Fine Mediterranean Sea Salt Crystals",
+            "amount": 10,
+            "unit": "g",
+            "packageSize": "26.5 oz",
+            "packagePrice": 2.5,
+            "cost": 0.03
+          },
+          {
+            "ingredientId": "chocolate-primary",
+            "name": "Semisweet Chocolate Chips",
+            "sourceType": "heb",
+            "sourceName": "Hershey's Semi Sweet Chocolate Baking Chips",
+            "amount": 240,
+            "unit": "g",
+            "packageSize": "12 oz",
+            "packagePrice": 4.48,
+            "cost": 3.16
+          },
+          {
+            "ingredientId": "chocolate-accent",
+            "name": "Dark Chocolate Chips (Ghirardelli 60%)",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Organics 70% Cacao Bitter-Sweet Chocolate Baking Chips",
+            "amount": 240,
+            "unit": "g",
+            "packageSize": "10 oz",
+            "packagePrice": 6.28,
+            "cost": 5.32
+          },
+          {
+            "ingredientId": "chocolate-tops",
+            "name": "Semisweet Chocolate Chips (press-in tops)",
+            "sourceType": "heb",
+            "sourceName": "Nestle Toll House Semi Sweet Chocolate Chips",
+            "amount": 80,
+            "unit": "g",
+            "packageSize": "12 oz",
+            "packagePrice": 4.68,
+            "cost": 1.1
+          },
+          {
+            "ingredientId": "flaky-salt",
+            "name": "Flaky Sea Salt (Maldon)",
+            "sourceType": "heb",
+            "sourceName": "Maldon Sea Salt Flakes",
+            "amount": 3,
+            "unit": "g",
+            "packageSize": "8.5 oz",
+            "packagePrice": 5.98,
+            "cost": 0.07
+          }
+        ],
+        "total": 21.04,
+        "perServing": 0.96,
+        "servings": 22,
+        "estimatedAt": "2026-11-20"
+      },
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Brown Butter & Mix Dough",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter",
+              "total": 360,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "6/7 agents confirmed 225-227g browned butter as consensus"
+            },
+            {
+              "id": "dark-brown-sugar",
+              "name": "Dark Brown Sugar",
+              "total": 336,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across sources; 2:1 brown-to-white ratio"
+            },
+            {
+              "id": "granulated-sugar",
+              "name": "Granulated Sugar",
+              "total": 154,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Provides crispness and spread balance"
+            },
+            {
+              "id": "egg-yolks",
+              "name": "Egg Yolks (large)",
+              "total": 90,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Yolks only removes excess moisture; validated by JennyBlogs bake-off winner"
+            },
+            {
+              "id": "sourdough-discard",
+              "name": "Sourdough Discard (100% hydration)",
+              "total": 160,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "100-150g sweet spot for overnight ferment; discard preferred over active"
+            },
+            {
+              "id": "vanilla",
+              "name": "Vanilla Extract",
+              "total": 21,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "1 tbsp; bean paste upgrade recommended"
+            },
+            {
+              "id": "ap-flour",
+              "name": "All-Purpose Flour",
+              "total": 240,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "AP-dominant blend"
+            },
+            {
+              "id": "bread-flour",
+              "name": "Bread Flour",
+              "total": 112,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "AP+bread blend is our v1 differentiator; most blogs use AP only but KAB and Edd Kimber validate the blend"
+            },
+            {
+              "id": "einkorn-flour",
+              "name": "Einkorn Flour (Barton Springs Mill)",
+              "total": 160,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Preferred swap: 50g from AP + 50g from bread per batch. Tested across multiple double-batch bakes."
+            },
+            {
+              "id": "baking-soda",
+              "name": "Baking Soda",
+              "total": 8,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Reacts with sourdough acid for lift and browning"
+            },
+            {
+              "id": "baking-powder",
+              "name": "Baking Powder",
+              "total": 3,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Insurance lift; some recipes omit"
+            },
+            {
+              "id": "fine-sea-salt",
+              "name": "Fine Sea Salt",
+              "total": 10,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Consistent across sources"
+            },
+            {
+              "id": "chocolate-primary",
+              "name": "Semisweet Chocolate Chips (e.g. Nestl\u00e9 Toll House)",
+              "total": 240,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Bulk fold chocolate. 150g semisweet half of the 300g fold."
+            },
+            {
+              "id": "chocolate-accent",
+              "name": "Dark Chocolate Chips (e.g. Ghirardelli 60% Bittersweet)",
+              "total": 240,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Darker accent fold chocolate. 150g dark half of the 300g fold. Guittard 64% bar (Central Market) is the top-ranked alternative."
+            },
+            {
+              "id": "flaky-salt",
+              "name": "Flaky Sea Salt (Maldon)",
+              "total": 3,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across every source"
+            }
+          ]
+        },
+        {
+          "stageId": "BAKE",
+          "stageName": "Bake",
+          "ingredients": [
+            {
+              "id": "chocolate-tops",
+              "name": "Semisweet Chocolate Chips",
+              "total": 80,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Press into tops of shaped cookies before baking. Kept separate from fold chocolate \u2014 gathered at bake time, not with dough ingredients."
+            }
+          ]
+        }
+      ]
     }
   ],
   "reheat": {
