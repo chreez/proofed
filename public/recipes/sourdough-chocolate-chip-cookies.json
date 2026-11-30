@@ -5535,8 +5535,52 @@
         "Baked off 9/27 \u2014 75 cookies total (8\u00d72\u00d74 + 11).",
         "Cookies came out noticeably round compared to previous batches \u2014 possibly Tillamook butter."
       ],
-      "photos": [],
+      "photos": [
+        {
+          "name": "img-8816",
+          "src": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-8816-800w.webp",
+          "thumb": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-8816-400w.webp",
+          "alt": "Counter shot of active portioning — test batch of baked cookies on parchment at left, large flat tray of scooped dough balls wrapped in plastic at right.",
+          "usage": "process"
+        },
+        {
+          "name": "img-8823",
+          "src": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-8823-800w.webp",
+          "thumb": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-8823-400w.webp",
+          "alt": "Four labeled Ziploc bags of scooped dough balls on the counter alongside a small plate of baked cookies on parchment — end of portioning session, bags ready for freezer.",
+          "usage": "process"
+        },
+        {
+          "name": "img-9008",
+          "src": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-9008-800w.webp",
+          "thumb": "/images/sourdough-chocolate-chip-cookies/2026-09-27/img-9008-400w.webp",
+          "alt": "Eight cookies packed in an open kraft paper bakery box — uniform round shape, chocolate chips on top, flaky salt finish.",
+          "usage": "hero"
+        }
+      ],
       "next_time": [],
+      "cost": {
+        "items": [
+          { "ingredientId": "butter", "name": "Unsalted Butter", "sourceName": "Hill Country Fare Unsalted Butter Sticks", "packageSize": "4 ct", "packagePrice": 2.78, "cost": 4.52, "sourceType": "heb", "amount": 735, "unit": "g" },
+          { "ingredientId": "dark-brown-sugar", "name": "Dark Brown Sugar", "sourceName": "Imperial Sugar Pure Cane Dark Brown Sugar", "packageSize": "2 lbs", "packagePrice": 2.82, "cost": 2.13, "sourceType": "heb", "amount": 686, "unit": "g" },
+          { "ingredientId": "granulated-sugar", "name": "Granulated Sugar", "sourceName": "H-E-B Pure Cane Extra Fine Granulated Sugar", "packageSize": "4 lbs", "packagePrice": 3.54, "cost": 0.61, "sourceType": "heb", "amount": 314, "unit": "g" },
+          { "ingredientId": "egg-yolks", "name": "Egg Yolks (large)", "sourceName": "Hill Country Fare Grade A Large White Eggs", "packageSize": "18 ct", "packagePrice": 2.47, "cost": 0.49, "sourceType": "heb", "amount": 180, "unit": "g" },
+          { "ingredientId": "vanilla", "name": "Vanilla Extract", "sourceName": "H-E-B Pure Madagascar Bourbon Vanilla Extract", "packageSize": "4 oz", "packagePrice": 9.98, "cost": 3.71, "sourceType": "heb", "amount": 42, "unit": "g" },
+          { "ingredientId": "ap-flour", "name": "All-Purpose Flour", "sourceName": "King Arthur Unbleached All-Purpose Flour", "packageSize": "5 lbs", "packagePrice": 5.48, "cost": 1.18, "sourceType": "heb", "amount": 490, "unit": "g" },
+          { "ingredientId": "bread-flour", "name": "Bread Flour", "sourceName": "King Arthur Unbleached Bread Flour", "packageSize": "10 lbs", "packagePrice": 11.38, "cost": 0.57, "sourceType": "heb", "amount": 229, "unit": "g" },
+          { "ingredientId": "einkorn-flour", "name": "Einkorn Flour (Barton Springs Mill)", "sourceName": "Jovial 100% Organic Einkorn Whole Wheat Flour", "packageSize": "2 lb", "packagePrice": 9.29, "cost": 3.35, "sourceType": "heb", "amount": 327, "unit": "g" },
+          { "ingredientId": "baking-soda", "name": "Baking Soda", "sourceName": "Hill Country Fare Pure Baking Soda", "packageSize": "16 oz", "packagePrice": 0.89, "cost": 0.03, "sourceType": "heb", "amount": 16, "unit": "g" },
+          { "ingredientId": "baking-powder", "name": "Baking Powder", "sourceName": "Hill Country Fare Double Acting Baking Powder", "packageSize": "8.1 oz", "packagePrice": 2.08, "cost": 0.06, "sourceType": "heb", "amount": 7, "unit": "g" },
+          { "ingredientId": "fine-sea-salt", "name": "Fine Sea Salt", "sourceName": "H-E-B Fine Mediterranean Sea Salt Crystals", "packageSize": "26.5 oz", "packagePrice": 2.50, "cost": 0.07, "sourceType": "heb", "amount": 20, "unit": "g" },
+          { "ingredientId": "chocolate-primary", "name": "Semisweet Chocolate Chips (fold)", "sourceName": "Hill Country Fare Semi-Sweet Chocolate Chips", "packageSize": "12 oz", "packagePrice": 3.58, "cost": 5.16, "sourceType": "heb", "amount": 490, "unit": "g" },
+          { "ingredientId": "chocolate-accent", "name": "Dark Chocolate Chips (fold — 60% blend)", "sourceName": "Hershey's Special Dark Mildly Sweet Chocolate Baking Chips", "packageSize": "12 oz", "packagePrice": 4.48, "cost": 6.46, "sourceType": "heb", "amount": 490, "unit": "g" },
+          { "ingredientId": "chocolate-tops", "name": "Semisweet Chocolate Chips (tops)", "sourceName": "Hill Country Fare Semi-Sweet Chocolate Chips", "packageSize": "12 oz", "packagePrice": 3.58, "cost": 1.72, "sourceType": "heb", "amount": 163, "unit": "g" },
+          { "ingredientId": "flaky-salt", "name": "Flaky Sea Salt (Maldon)", "sourceName": "Maldon Smoked Sea Salt Flakes", "packageSize": "4.4 oz", "packagePrice": 4.38, "cost": 0.25, "sourceType": "heb", "amount": 7, "unit": "g" }
+        ],
+        "total": 30.31,
+        "servings": 75,
+        "perServing": 0.40
+      },
       "weather": {
         "location": "Austin, TX",
         "date": "2026-09-27",
