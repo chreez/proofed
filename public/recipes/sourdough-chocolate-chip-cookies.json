@@ -6160,11 +6160,174 @@
       "status": "in_progress",
       "multiplier": 1.609,
       "notes": [
-        "1.609\u00d7 batch \u2014 362g browned butter anchor."
+        "1.609\u00d7 batch \u2014 362g browned butter anchor.",
+        "Vanilla: Tahitian vanilla extract (have been using it lately)."
       ],
       "photos": [],
-      "next_time": [],
-      "summary": null
+      "next_time": [
+        {
+          "text": "Consider making Tahitian vanilla extract the standard \u2014 working well in recent bakes."
+        }
+      ],
+      "summary": null,
+      "ingredients": [
+        {
+          "stageId": "PREP",
+          "stageName": "Brown Butter & Mix Dough",
+          "ingredients": [
+            {
+              "id": "butter",
+              "name": "Unsalted Butter",
+              "total": 362,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "6/7 agents confirmed 225-227g browned butter as consensus"
+            },
+            {
+              "id": "dark-brown-sugar",
+              "name": "Dark Brown Sugar",
+              "total": 338,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across sources; 2:1 brown-to-white ratio"
+            },
+            {
+              "id": "granulated-sugar",
+              "name": "Granulated Sugar",
+              "total": 154,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Provides crispness and spread balance"
+            },
+            {
+              "id": "egg-yolks",
+              "name": "Egg Yolks (large)",
+              "total": 87,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Yolks only removes excess moisture; validated by JennyBlogs bake-off winner"
+            },
+            {
+              "id": "sourdough-discard",
+              "name": "Sourdough Discard (100% hydration)",
+              "total": 241,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "100-150g sweet spot for overnight ferment; discard preferred over active"
+            },
+            {
+              "id": "vanilla",
+              "name": "Tahitian Vanilla Extract",
+              "total": 21,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "1 tbsp; bean paste upgrade recommended"
+            },
+            {
+              "id": "ap-flour",
+              "name": "All-Purpose Flour",
+              "total": 241,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "AP-dominant blend"
+            },
+            {
+              "id": "bread-flour",
+              "name": "Bread Flour",
+              "total": 113,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "AP+bread blend is our v1 differentiator; most blogs use AP only but KAB and Edd Kimber validate the blend"
+            },
+            {
+              "id": "einkorn-flour",
+              "name": "Einkorn Flour (Barton Springs Mill)",
+              "total": 161,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Preferred swap: 50g from AP + 50g from bread per batch. Tested across multiple double-batch bakes."
+            },
+            {
+              "id": "baking-soda",
+              "name": "Baking Soda",
+              "total": 8,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Reacts with sourdough acid for lift and browning"
+            },
+            {
+              "id": "baking-powder",
+              "name": "Baking Powder",
+              "total": 3,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Insurance lift; some recipes omit"
+            },
+            {
+              "id": "fine-sea-salt",
+              "name": "Fine Sea Salt",
+              "total": 10,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Consistent across sources"
+            },
+            {
+              "id": "chocolate-primary",
+              "name": "Semisweet Chocolate Chips (e.g. Nestl\u00e9 Toll House)",
+              "total": 241,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Bulk fold chocolate. 150g semisweet half of the 300g fold."
+            },
+            {
+              "id": "chocolate-accent",
+              "name": "Dark Chocolate Chips (e.g. Ghirardelli 60% Bittersweet)",
+              "total": 241,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "medium",
+              "rationale": "Darker accent fold chocolate. 150g dark half of the 300g fold. Guittard 64% bar (Central Market) is the top-ranked alternative."
+            },
+            {
+              "id": "flaky-salt",
+              "name": "Flaky Sea Salt (Maldon)",
+              "total": 3,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Universal across every source"
+            }
+          ]
+        },
+        {
+          "stageId": "BAKE",
+          "stageName": "Bake",
+          "ingredients": [
+            {
+              "id": "chocolate-tops",
+              "name": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
+              "total": 80,
+              "unit": "g",
+              "breakdown": null,
+              "confidence": "high",
+              "rationale": "Press into tops of shaped cookies before baking. Ghirardelli Semi-Sweet preferred over Nestl\u00e9 for tops \u2014 better finish on the visible chips."
+            }
+          ]
+        }
+      ]
     }
   ],
   "reheat": {
