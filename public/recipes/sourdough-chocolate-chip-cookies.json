@@ -6161,7 +6161,8 @@
       "multiplier": 1.609,
       "notes": [
         "1.609\u00d7 batch \u2014 362g browned butter anchor.",
-        "Vanilla: Tahitian vanilla extract (have been using it lately)."
+        "Vanilla: Tahitian vanilla extract (have been using it lately).",
+        "36 cookies yielded (estimated 37)."
       ],
       "photos": [],
       "next_time": [
@@ -6170,6 +6171,7 @@
         }
       ],
       "summary": null,
+      "actual_yield": 36,
       "ingredients": [
         {
           "stageId": "PREP",
