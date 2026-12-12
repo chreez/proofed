@@ -6157,12 +6157,14 @@
       "date": "2026-12-07",
       "start_date": "2026-12-06",
       "version": "v2.7.0",
-      "status": "in_progress",
       "multiplier": 1.609,
       "notes": [
         "1.609\u00d7 batch \u2014 362g browned butter anchor.",
         "Vanilla: Tahitian vanilla extract (have been using it lately).",
-        "36 cookies yielded (estimated 37)."
+        "36 cookies yielded (estimated 37), plus one small tester cookie \u2014 effectively 36.5. Yield is almost exactly 3 dozen.",
+        "Target for a week of sales: 36 cookies.",
+        "Had the full scaled amount of discard.",
+        "Cookies came out good."
       ],
       "photos": [],
       "next_time": [
@@ -6170,8 +6172,201 @@
           "text": "Consider making Tahitian vanilla extract the standard \u2014 working well in recent bakes."
         }
       ],
-      "summary": null,
+      "summary": "1.6\u00d7 batch on 362g brown butter with Tahitian vanilla \u2014 mixed 12/6, baked 12/7, 36 cookies, came out good.",
       "actual_yield": 36,
+      "cost": {
+        "total": 22.79,
+        "perServing": 0.63,
+        "servings": 36,
+        "estimatedAt": "2026-12-07",
+        "items": [
+          {
+            "ingredientId": "butter",
+            "name": "Unsalted Butter",
+            "sourceType": "heb",
+            "sourceName": "Central Market European Style Unsalted Butter Sticks",
+            "amount": 362,
+            "unit": "g",
+            "packageSize": "4 ct (16 oz)",
+            "packagePrice": 5.98,
+            "cost": 4.77
+          },
+          {
+            "ingredientId": "dark-brown-sugar",
+            "name": "Dark Brown Sugar",
+            "sourceType": "heb",
+            "sourceName": "Imperial Sugar Pure Cane Dark Brown Sugar",
+            "amount": 338,
+            "unit": "g",
+            "packageSize": "2 lbs",
+            "packagePrice": 2.82,
+            "cost": 1.05
+          },
+          {
+            "ingredientId": "granulated-sugar",
+            "name": "Granulated Sugar",
+            "sourceType": "heb",
+            "sourceName": "H-E-B Pure Cane Extra Fine Granulated Sugar",
+            "amount": 154,
+            "unit": "g",
+            "packageSize": "4 lbs",
+            "packagePrice": 3.54,
+            "cost": 0.3
+          },
+          {
+            "ingredientId": "egg-yolks",
+            "name": "Egg Yolks (large)",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Grade A Large White Eggs",
+            "amount": 87,
+            "unit": "g",
+            "packageSize": "12 ct",
+            "packagePrice": 1.67,
+            "cost": 0.24
+          },
+          {
+            "ingredientId": "sourdough-discard",
+            "name": "Sourdough Discard (100% hydration)",
+            "sourceType": "rate",
+            "sourceName": "Home-maintained starter discard (free)",
+            "amount": 241,
+            "unit": "g",
+            "packageSize": "pantry",
+            "packagePrice": 0,
+            "cost": 0.0
+          },
+          {
+            "ingredientId": "vanilla",
+            "name": "Tahitian Vanilla Extract",
+            "sourceType": "heb",
+            "sourceName": "Nielsen-Massey Tahitian Pure Vanilla Extract",
+            "amount": 21,
+            "unit": "g",
+            "packageSize": "4 oz",
+            "packagePrice": 21.99,
+            "cost": 4.07
+          },
+          {
+            "ingredientId": "ap-flour",
+            "name": "All-Purpose Flour",
+            "sourceType": "heb",
+            "sourceName": "King Arthur Unbleached All-Purpose Flour",
+            "amount": 241,
+            "unit": "g",
+            "packageSize": "5 lbs",
+            "packagePrice": 5.48,
+            "cost": 0.58
+          },
+          {
+            "ingredientId": "bread-flour",
+            "name": "Bread Flour",
+            "sourceType": "heb",
+            "sourceName": "King Arthur Unbleached Bread Flour",
+            "amount": 113,
+            "unit": "g",
+            "packageSize": "10 lbs",
+            "packagePrice": 11.38,
+            "cost": 0.28
+          },
+          {
+            "ingredientId": "einkorn-flour",
+            "name": "Einkorn Flour (Barton Springs Mill)",
+            "sourceType": "manual",
+            "sourceName": "Barton Springs Mill Einkorn Flour \u2014 5 lb",
+            "amount": 161,
+            "unit": "g",
+            "packageSize": "5 lb",
+            "packagePrice": 22.0,
+            "cost": 1.56
+          },
+          {
+            "ingredientId": "baking-soda",
+            "name": "Baking Soda",
+            "sourceType": "heb",
+            "sourceName": "Clabber Girl Multi-Purpose Baking Soda",
+            "amount": 8,
+            "unit": "g",
+            "packageSize": "12 oz",
+            "packagePrice": 1.64,
+            "cost": 0.04
+          },
+          {
+            "ingredientId": "baking-powder",
+            "name": "Baking Powder",
+            "sourceType": "heb",
+            "sourceName": "Hill Country Fare Double Acting Baking Powder",
+            "amount": 3,
+            "unit": "g",
+            "packageSize": "8.1 oz",
+            "packagePrice": 2.08,
+            "cost": 0.03
+          },
+          {
+            "ingredientId": "fine-sea-salt",
+            "name": "Fine Sea Salt",
+            "sourceType": "heb",
+            "sourceName": "Morton Fine Sea Salt",
+            "amount": 10,
+            "unit": "g",
+            "packageSize": "17.6 oz",
+            "packagePrice": 2.98,
+            "cost": 0.06
+          },
+          {
+            "ingredientId": "chocolate-primary",
+            "name": "Semisweet Chocolate Chips (e.g. Nestl\u00e9 Toll House)",
+            "sourceType": "heb",
+            "sourceName": "Nestle Toll House Semi Sweet Chocolate Chips",
+            "amount": 241,
+            "unit": "g",
+            "packageSize": "24 oz",
+            "packagePrice": 7.97,
+            "cost": 2.82
+          },
+          {
+            "ingredientId": "chocolate-accent",
+            "name": "Dark Chocolate Chips (e.g. Ghirardelli 60% Bittersweet)",
+            "sourceType": "heb",
+            "sourceName": "Ghirardelli Premium Baking 60% Cacao Bittersweet Chocolate Chips",
+            "amount": 241,
+            "unit": "g",
+            "packageSize": "10 oz",
+            "packagePrice": 6.38,
+            "cost": 5.42
+          },
+          {
+            "ingredientId": "chocolate-tops",
+            "name": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
+            "sourceType": "heb",
+            "sourceName": "Ghirardelli Premium Baking Semi-Sweet Chocolate Chips",
+            "amount": 80,
+            "unit": "g",
+            "packageSize": "12 oz",
+            "packagePrice": 6.38,
+            "cost": 1.5
+          },
+          {
+            "ingredientId": "flaky-salt",
+            "name": "Flaky Sea Salt (Maldon)",
+            "sourceType": "heb",
+            "sourceName": "Maldon Sea Salt Flakes",
+            "amount": 3,
+            "unit": "g",
+            "packageSize": "8.5 oz",
+            "packagePrice": 5.98,
+            "cost": 0.07
+          }
+        ]
+      },
+      "weather": {
+        "location": "Austin, TX",
+        "date": "2026-12-07",
+        "temp_high_f": 56.9,
+        "temp_low_f": 45.8,
+        "humidity_avg_percent": 64,
+        "condition": "Overcast",
+        "source": "open-meteo"
+      },
       "ingredients": [
         {
           "stageId": "PREP",

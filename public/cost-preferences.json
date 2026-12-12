@@ -99,12 +99,12 @@
     },
     "vanilla": {
       "lastUsed": {
-        "name": "H-E-B Pure Madagascar Bourbon Vanilla Extract",
-        "brand": "H-E-B",
-        "sizeGrams": 118,
-        "packagePrice": 9.98,
-        "packageSize": "4 oz (~118 g)",
-        "updatedAt": "2026-07-31"
+        "name": "Nielsen-Massey Tahitian Pure Vanilla Extract",
+        "brand": "Nielsen-Massey",
+        "sizeGrams": 113.4,
+        "packagePrice": 21.99,
+        "packageSize": "4 oz",
+        "updatedAt": "2026-12-07"
       }
     },
     "ap-flour": {
@@ -181,20 +181,20 @@
     },
     "fine-sea-salt": {
       "pinned": {
-        "name": "H-E-B Fine Mediterranean Sea Salt Crystals",
-        "brand": "H-E-B",
-        "sizeGrams": 751.26,
-        "packagePrice": 2.5,
-        "packageSize": "26.5 oz",
-        "updatedAt": "2026-07-31"
+        "name": "Morton Fine Sea Salt",
+        "brand": "Morton",
+        "sizeGrams": 499,
+        "packagePrice": 2.98,
+        "packageSize": "17.6 oz",
+        "updatedAt": "2026-12-07"
       },
       "lastUsed": {
-        "name": "H-E-B Fine Mediterranean Sea Salt Crystals",
-        "brand": "H-E-B",
-        "sizeGrams": 751.26,
-        "packagePrice": 2.5,
-        "packageSize": "26.5 oz",
-        "updatedAt": "2026-07-31"
+        "name": "Morton Fine Sea Salt",
+        "brand": "Morton",
+        "sizeGrams": 499,
+        "packagePrice": 2.98,
+        "packageSize": "17.6 oz",
+        "updatedAt": "2026-12-07"
       }
     },
     "dark-brown-sugar": {
@@ -259,6 +259,60 @@
         "packagePrice": 5.98,
         "packageSize": "4 ct (1 lb)",
         "updatedAt": "2026-11-20"
+      },
+      "pinned": {
+        "name": "Central Market European Style Unsalted Butter Sticks",
+        "brand": "Central Market",
+        "sizeGrams": 454,
+        "packagePrice": 5.98,
+        "packageSize": "4 ct (16 oz)",
+        "updatedAt": "2026-12-07"
+      }
+    },
+    "egg-yolks": {
+      "lastUsed": {
+        "name": "Hill Country Fare Grade A Large White Eggs",
+        "brand": "Hill Country Fare",
+        "sizeGrams": 600,
+        "packagePrice": 1.67,
+        "packageSize": "12 ct",
+        "updatedAt": "2026-12-07"
+      }
+    },
+    "baking-soda": {
+      "lastUsed": {
+        "name": "Clabber Girl Multi-Purpose Baking Soda",
+        "brand": "Clabber Girl",
+        "sizeGrams": 340.2,
+        "packagePrice": 1.64,
+        "packageSize": "12 oz",
+        "updatedAt": "2026-12-07"
+      },
+      "pinned": {
+        "name": "Clabber Girl Multi-Purpose Baking Soda",
+        "brand": "Clabber Girl",
+        "sizeGrams": 340.2,
+        "packagePrice": 1.64,
+        "packageSize": "12 oz",
+        "updatedAt": "2026-12-07"
+      }
+    },
+    "chocolate-primary": {
+      "lastUsed": {
+        "name": "Nestle Toll House Semi Sweet Chocolate Chips",
+        "brand": "Nestle",
+        "sizeGrams": 680.4,
+        "packagePrice": 7.97,
+        "packageSize": "24 oz",
+        "updatedAt": "2026-12-07"
+      },
+      "pinned": {
+        "name": "Nestle Toll House Semi Sweet Chocolate Chips",
+        "brand": "Nestle",
+        "sizeGrams": 680.4,
+        "packagePrice": 7.97,
+        "packageSize": "24 oz",
+        "updatedAt": "2026-12-07"
       }
     }
   }
